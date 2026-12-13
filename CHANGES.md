@@ -67,3 +67,34 @@ To bring a blog back later, add real articles under `blog/`, remove the matching
 ## Still open
 
 - Keyword targets and new content: see the SEO plan.
+
+## 2026-12-13 — keyword alignment
+
+Target pattern per site: `[Game] distributor`, `[Game] backend`,
+`[Game] agent(s) and distributor`, `[Game] credits`, `[Game] API`.
+One page owns each phrase (title, H1 and meta description):
+
+| Keyword | Vegas Sweeps | Cash Frenzy | Game Room | Crown Codex |
+|---|---|---|---|---|
+| distributor | `/become-vegas-sweeps-distributor/` | `/` | `/` | `/` |
+| agent and distributor | `/` | `/cash-frenzy-distributor/` | `/game-room-distributor/` | `/crown-codex-distributor/` |
+| backend | `/vegas-sweeps-backend-panel/` | `/cash-frenzy-backend/` | `/game-room-backend/` | `/crown-codex-backend/` |
+| credits | `/vegas-sweeps-credits-and-points/` (+ `/buy-vegas-sweeps-credits/` for "buy") | `/buy-cash-frenzy-credits/` | `/buy-game-room-credits/` | `/buy-crown-codex-credits/` |
+| API | `/vegas-sweeps-api/` | `/cash-frenzy-api-integration/` | `/game-room-api-integration/` | `/crown-codex-api-integration/` |
+
+Changes made for this:
+
+- Crown Codex home: title, H1 and description now lead with "Crown Codex Distributor"
+  (was "Crown Codex Agent Login").
+- Crown Codex distributor page: title, H1, description and intro now say
+  "Crown Codex Agent and Distributor Levels" (no page carried that phrase before).
+- Cash Frenzy and Game Room home descriptions now contain the distributor phrase.
+- Cash Frenzy API page: description and one heading now say "Cash Frenzy API".
+- Game Room API and Vegas Sweeps buy-credits intros name the keyword once.
+- Vegas Sweeps home description now says "agent and distributor".
+- Vegas Sweeps footer on all pages now links to the credits-and-points page and the
+  API page (they had one or two internal links each).
+- Removed placeholder `"#"` URLs from the Organization structured data on the
+  Cash Frenzy, Game Room and Crown Codex home pages.
+
+No URLs changed.
