@@ -28,3 +28,6 @@ HOW IT RUNS ON RAILWAY
     railway up --ci -s cashfrenzy-site -e production -p gamebridge-api
 
 This folder contains no passwords, tokens or API keys.
+
+UPDATE Dec 13, 2026: this copy has SEO/technical fixes applied on top of the live version and has not been deployed yet.
+See CHANGES.md in the repository root.

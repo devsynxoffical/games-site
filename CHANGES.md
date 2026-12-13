@@ -1,0 +1,58 @@
+# SEO and technical fixes (Dec 13, 2026)
+
+These changes are in the repository but are **not live** until each site is deployed.
+Page text, design, images, `sitemap.xml`, `robots.txt`, `redirects.json` and the Dockerfiles are unchanged.
+
+## vegassweep-site
+
+- `contact/`: meta description shortened from 190 to 149 characters (including the Open Graph and Twitter copies).
+- `server.py`: `/index.html` and `/page/index.html` now 301 to the clean folder URL, and `README-DEPLOY.txt` is no longer served.
+
+## cashfrenzy-site
+
+- 10 internal links that pointed at old, redirected blog URLs now point straight at the final URL.
+- Home title 65 → 59 characters.
+- `cash-frenzy-distributor/`: title 72 → 60, description 196 → 145.
+- `cash-frenzy-backend/`: description 164 → 126.
+- `cash-frenzy-api-integration/`: description 167 → 147.
+- `blog/`: post-card headings changed from `h3` to `h2` so heading levels no longer skip; the look is the same.
+- `server.py` replaced (see below).
+
+## gameroom-site
+
+- 901 relative links rewritten to clean root-absolute URLs. 439 of them were wrong: on `/blog/` and on every blog post
+  the logo, icons and menu links were broken ("Home" went to `/blog/`, guide links returned 404).
+- No link uses `.../index.html` any more, so the duplicate `/page/index.html` URLs stop being created.
+- 2 internal links that pointed at a redirected blog URL now point at the final URL.
+- `game-room-distributor/`: title 68 → 58, description 192 → 143.
+- `blog/`: post-card headings changed from `h3` to `h2`; the look is the same.
+- `server.py` replaced (see below).
+
+## crowncodex-site
+
+- 971 relative links rewritten to clean root-absolute URLs. 482 of them were wrong: on `/blog/` and on every blog post
+  the logo, icons and menu links were broken, and on `/blog/` the scripts (including live chat) did not load.
+- No link uses `.../index.html` any more.
+- `blog/`: post-card headings changed from `h3` to `h2`; the look is the same.
+- `server.py` replaced (see below).
+
+## New `server.py` (cashfrenzy, gameroom, crowncodex)
+
+Same start command, same `PORT` variable, no new dependencies.
+
+- Kept: `www` → bare-domain 301, `redirects.json` (301 and 410), IndexNow key files, folder URLs.
+- New: `/index.html` and `/page/index.html` 301 to the clean URL.
+- New: folders without a page return 404 instead of a file listing.
+- New: `server.py`, `Dockerfile`, `Procfile`, `runtime.txt`, `README-DEPLOY.txt` and `redirects.json` are no longer downloadable.
+- New: gzip for HTML, JS and XML; cache headers (HTML `no-cache`, images and JS one day); a 404 page marked `noindex`.
+
+## Checked locally
+
+- Every sitemap URL returns 200 with the correct canonical.
+- No broken internal links or files, and no script errors when every page is loaded in a browser.
+
+## Still open
+
+- The 14 blog posts on each of cashfrenzy, gameroom and crowncodex are 65–76% one repeated sentence.
+  They are untouched here; removing or rewriting them is a separate decision.
+- Five blog post titles are 1–4 characters over 60.

@@ -9,7 +9,7 @@ CANON = "vegassweepdistributor.com"
 TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "application/javascript; charset=utf-8",
          ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml",
          ".ico": "image/x-icon", ".xml": "application/xml; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".json": "application/json"}
-HIDDEN = {"server.py", "Dockerfile"}
+HIDDEN = {"server.py", "Dockerfile", "README-DEPLOY.txt"}
 
 class H(BaseHTTPRequestHandler):
     server_version = "vs"
@@ -31,6 +31,8 @@ class H(BaseHTTPRequestHandler):
             return self._send(301, b"", extra={"Location": "https://" + CANON + raw}, head=head)
         if ".." in path.split("/"):
             return self._send(404, b"Not found", head=head)
+        if path == "/index.html" or path.endswith("/index.html"):
+            return self._send(301, b"", extra={"Location": path[:-10] + (("?" + raw.split("?", 1)[1]) if "?" in raw else "")}, head=head)
         fp = (ROOT / path.lstrip("/"))
         if fp.is_dir():
             if not path.endswith("/"):
