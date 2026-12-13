@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gameroom777distributor.com/sitemap.xml
