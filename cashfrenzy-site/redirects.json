@@ -1,6 +1,19 @@
 {
-  "/blog/cash-frenzy-agent-and-distributor-redeem-window/": "/blog/cash-frenzy-agent-and-distributor-redeem-queue/",
-  "/blog/cash-frenzy-agent-and-distributor-redeem-window": "/blog/cash-frenzy-agent-and-distributor-redeem-queue/",
-  "/blog/cash-frenzy-distributor-freeze-quiet-agents/": "/blog/cash-frenzy-distributor-freeze-idle-seats/",
-  "/blog/cash-frenzy-distributor-freeze-quiet-agents": "/blog/cash-frenzy-distributor-freeze-idle-seats/"
+  "/blog/": "410",
+  "/blog/cash-frenzy-admin-panel-revoke-staff-same-day/": "410",
+  "/blog/cash-frenzy-agent-and-distributor-morning-float/": "410",
+  "/blog/cash-frenzy-agent-and-distributor-night-cutoff/": "410",
+  "/blog/cash-frenzy-agent-and-distributor-redeem-queue/": "410",
+  "/blog/cash-frenzy-agent-and-distributor-shift-notes/": "410",
+  "/blog/cash-frenzy-backend-load-redeem-rhythm/": "410",
+  "/blog/cash-frenzy-credits-confirm-rate-in-writing/": "410",
+  "/blog/cash-frenzy-distributor-agent-load-cap/": "410",
+  "/blog/cash-frenzy-distributor-agent-prepaid-proof/": "410",
+  "/blog/cash-frenzy-distributor-agent-receipt-folder/": "410",
+  "/blog/cash-frenzy-distributor-agent-receipt-match/": "410",
+  "/blog/cash-frenzy-distributor-freeze-idle-seats/": "410",
+  "/blog/cash-frenzy-distributor-one-rate-thread/": "410",
+  "/blog/cash-frenzy-distributor-when-to-add-sub/": "410",
+  "/blog/cash-frenzy-agent-and-distributor-redeem-window/": "410",
+  "/blog/cash-frenzy-distributor-freeze-quiet-agents/": "410"
 }

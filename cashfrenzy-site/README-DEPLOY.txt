@@ -5,7 +5,7 @@ Exported: Dec 13, 2026 (PKT). This is the exact source that is live on the domai
 
 WHAT IS IN THIS FOLDER
 - Static website: plain HTML, CSS, JS and images. There is no build step.
-- Each page is a folder with an index.html inside (for example cash-frenzy-backend/index.html, blog/<post>/index.html).
+- Each page is a folder with an index.html inside (for example cash-frenzy-backend/index.html).
   Edit those HTML files directly. The home page is index.html.
 - assets/ holds the CSS, JavaScript, images and the live chat widget.
 - sitemap.xml and robots.txt are served as they are. If you add or remove a page,

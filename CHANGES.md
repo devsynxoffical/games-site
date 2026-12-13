@@ -51,8 +51,19 @@ Same start command, same `PORT` variable, no new dependencies.
 - Every sitemap URL returns 200 with the correct canonical.
 - No broken internal links or files, and no script errors when every page is loaded in a browser.
 
+## Filler blog removed (cashfrenzy, gameroom, crowncodex)
+
+Each of these sites had 14 blog posts that were 65–76% one repeated sentence. They were removed:
+
+- `blog/` deleted on all three sites: 14 posts each, the blog index and `rss.xml`.
+- Every removed URL (and the old slugs that redirected to them) is listed in `redirects.json` as `410`,
+  so search engines get "gone" rather than "not found" and drop them quickly.
+- The "Latest posts" block, the "Blog" menu link and the RSS `<link>` were removed from the remaining pages.
+- `sitemap.xml` now lists the 6 real pages of each site, with `lastmod` set to 2026-12-13.
+
+To bring a blog back later, add real articles under `blog/`, remove the matching `410` lines from
+`redirects.json`, and add the pages to `sitemap.xml`.
+
 ## Still open
 
-- The 14 blog posts on each of cashfrenzy, gameroom and crowncodex are 65–76% one repeated sentence.
-  They are untouched here; removing or rewriting them is a separate decision.
-- Five blog post titles are 1–4 characters over 60.
+- Keyword targets and new content: see the SEO plan.
