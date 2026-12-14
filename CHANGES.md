@@ -116,3 +116,13 @@ No URLs changed.
   now name the keyword ("How to start" → "How to become a Crown Codex distributor",
   "Backend questions" → "Game Room backend questions", ...). 12 pages.
 - Sitemap `lastmod` updated for the changed pages.
+
+## 2026-12-14 — FAQ hub pages (Cash Frenzy, Game Room, Crown Codex)
+
+- New `/faq/` page on each of the three sites. It collects every question already answered across the site
+  (39 / 34 / 39 questions), grouped by keyword: distributor, backend, admin panel, credits, API.
+  Each group links to its full guide with a keyword anchor. No new claims: every answer is copied from an existing page.
+- Menu link "FAQ" now goes to `/faq/` instead of the home-page anchor.
+- `/faq/` added to each `sitemap.xml` (7 URLs per site).
+- Home pages: fixed one broken sentence on Crown Codex ("We also run sites for , and .") and one garbled
+  sentence with two dead `href="#"` links on Cash Frenzy.
