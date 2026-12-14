@@ -126,3 +126,13 @@ No URLs changed.
 - `/faq/` added to each `sitemap.xml` (7 URLs per site).
 - Home pages: fixed one broken sentence on Crown Codex ("We also run sites for , and .") and one garbled
   sentence with two dead `href="#"` links on Cash Frenzy.
+
+## 2026-12-14 — removed blog URLs now redirect
+
+Search Console showed Google still listing the removed blog posts (positions 2–10 on Game Room), and a searcher
+who clicked one landed on a "gone" page. Each removed blog URL in `redirects.json` now sends a permanent redirect
+to the real page on the same topic instead of `410`:
+
+- agent / distributor posts → the distributor page
+- backend, admin panel and credits posts → the backend, admin panel and buy-credits pages
+- `/blog/` → `/faq/`
