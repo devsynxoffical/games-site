@@ -98,3 +98,21 @@ Changes made for this:
   Cash Frenzy, Game Room and Crown Codex home pages.
 
 No URLs changed.
+
+## 2026-12-14 — keyword page content
+
+- Vegas Sweeps: the three thinnest keyword pages were expanded using facts already
+  published elsewhere on the site (9% example rate, 5,000 points = $450, empty demo
+  first, prepaid, username only):
+  - `/buy-vegas-sweeps-credits/` 195 → 457 words, +3 FAQ
+  - `/vegas-sweeps-backend-panel/` 257 → 489 words, +3 FAQ
+  - `/become-vegas-sweeps-distributor/` 405 → 538 words, +2 FAQ
+  New FAQ entries are also in the FAQPage structured data.
+- Vegas Sweeps footer links now name the game ("Vegas Sweeps backend",
+  "Buy Vegas Sweeps credits", ...) instead of generic labels.
+- Vegas Sweeps `server.py` now gzips HTML, CSS, JS, XML and text (pages were sent
+  uncompressed: 73 KB → 15 KB for the buy-credits page).
+- Cash Frenzy, Game Room, Crown Codex: generic section headings on the keyword pages
+  now name the keyword ("How to start" → "How to become a Crown Codex distributor",
+  "Backend questions" → "Game Room backend questions", ...). 12 pages.
+- Sitemap `lastmod` updated for the changed pages.

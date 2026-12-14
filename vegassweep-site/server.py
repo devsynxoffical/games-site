@@ -1,4 +1,4 @@
-import os, mimetypes
+import os, mimetypes, gzip
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 from urllib.parse import unquote
@@ -44,6 +44,11 @@ class H(BaseHTTPRequestHandler):
         ctype = TYPES.get(fp.suffix.lower()) or mimetypes.guess_type(str(fp))[0] or "application/octet-stream"
         cache = "no-cache" if fp.suffix == ".html" else "public, max-age=86400"
         extra = {"Cache-Control": cache}
+        if fp.suffix.lower() in (".html", ".css", ".js", ".svg", ".xml", ".txt", ".json"):
+            extra["Vary"] = "Accept-Encoding"
+            if len(body) > 512 and "gzip" in (self.headers.get("Accept-Encoding") or "").lower():
+                body = gzip.compress(body, 6)
+                extra["Content-Encoding"] = "gzip"
         self._send(200, body, ctype, extra, head)
 
     def do_GET(self): self.handle_req(False)
