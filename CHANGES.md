@@ -136,3 +136,25 @@ to the real page on the same topic instead of `410`:
 - agent / distributor posts → the distributor page
 - backend, admin panel and credits posts → the backend, admin panel and buy-credits pages
 - `/blog/` → `/faq/`
+
+## 2026-12-15 — full audit follow-up (all four sites)
+
+Audit result: no crawl errors, every page indexable, pages fast on mobile. The gaps were thin or missing
+trust pages, text written for search engines, and duplicated sentences. Fixed:
+
+**Vegas Sweeps**
+- `/faq/` rebuilt as a hub: 48 questions in 8 groups (was 6 questions), each group linking to its guide.
+- `/about/` 50 → 400 words, `/contact/` 50 → 243 words, `/pricing/` 140 → 375 words (more examples at the
+  published 9% rate, 5 questions with FAQ structured data). Every fact comes from other pages of the site.
+- `/buy-vegas-sweeps-credits/`: 13 sentences that were word-for-word the same as `/vegas-sweeps-credits-and-points/` reworded.
+- Footer on all pages links to the official-links page (it had one inbound link) and the FAQ.
+
+**Cash Frenzy, Game Room, Crown Codex**
+- New `/about/` and `/contact/` pages on each site (who runs the site, how orders work, what to send first).
+  Menu "Contact" and footer "About us / Contact" now open these pages; leftover footer labels without links removed.
+- Distributor pages (Cash Frenzy, Game Room) and the Cash Frenzy backend page: removed text addressed to
+  search engines ("Searches for … all belong on this URL", "Google and buyers both look for…") and replaced it
+  with plain answers. The two distributor pages no longer share that block word for word.
+- Home pages: site-name structured data (`WebSite`) added. Cash Frenzy home: stray "aying." fragment removed.
+
+**All four servers**: `X-Content-Type-Options`, `Referrer-Policy` and `Strict-Transport-Security` headers added.
