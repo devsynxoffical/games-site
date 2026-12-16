@@ -158,3 +158,19 @@ trust pages, text written for search engines, and duplicated sentences. Fixed:
 - Home pages: site-name structured data (`WebSite`) added. Cash Frenzy home: stray "aying." fragment removed.
 
 **All four servers**: `X-Content-Type-Options`, `Referrer-Policy` and `Strict-Transport-Security` headers added.
+
+## 2026-12-16 — pages for what people search, and snippets with the rate
+
+Search Console shows people reach the Crown Codex site with "crown codex mobi", "crowncodex.mobi" and
+"crown codex 777", and the Vegas clicks come from its official-links and play pages. So:
+
+- **Crown Codex**: new `/crown-codex-official-links/` (player page, agent panel, no download, how to get a login).
+- **Cash Frenzy**: new `/cash-frenzy-official-links/` and `/pricing/` (6% promo, 5,000-point minimum).
+- **Game Room**: new `/pricing/` (6% rate, 5,000-point minimum).
+- Every sentence on the new pages restates something already published on the same site. No dollar examples
+  were added on Cash Frenzy or Game Room because those sites do not publish one.
+- New pages linked from the footer on every page, the home page, the FAQ and the buy-credits page; added to sitemaps.
+- Search snippets now show the published rate: Game Room home and buy-credits, Cash Frenzy home and buy-credits
+  (titles on the two buy-credits pages changed too). Crown Codex home description mentions the player and agent links.
+- **Vegas**: menu no longer cuts off "Contact" between 1101 and 1319 px wide (Signal and email icons are hidden
+  in the header at that width only; both stay in the footer and on the contact page).
