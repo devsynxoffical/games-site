@@ -195,3 +195,16 @@ So the sites now answer the searches that exist, using only facts already publis
 - **Game Room**: new `/gameroom-777-login/` (agent login, how players get a login, password safety, 5 questions).
 - Both new pages are linked from the footer of every page on their site, from the FAQ / official-links pages,
   and are in the sitemaps.
+
+## 2026-12-17 — sign-up, games and AceBook pages
+
+More pages for searches Google suggests ("vegas sweeps sign up", "crown codex casino", "acebook game"),
+again using only facts already published on each site:
+
+- **Vegas**: new `/vegas-sweeps-sign-up/` (player, agent and distributor sign-up steps, account types,
+  first message, safety, 6 questions). Linked from the footer on every page, the login page and the play page.
+- **Crown Codex**: new `/crown-codex-games/` (65 games: 39 slots, 21 fish rooms, 5 extras, jackpots, daily
+  rewards, with screenshots) and `/acebook-to-crown-codex/` (what replaced AceBook, steps for players and for
+  agents moving a team). Linked from the footer on every page, the home page, the distributor guide and the
+  official-links page.
+- Sitemaps updated (Vegas 15 URLs, Crown Codex 12).
