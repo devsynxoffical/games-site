@@ -174,3 +174,9 @@ Search Console shows people reach the Crown Codex site with "crown codex mobi", 
   (titles on the two buy-credits pages changed too). Crown Codex home description mentions the player and agent links.
 - **Vegas**: menu no longer cuts off "Contact" between 1101 and 1319 px wide (Signal and email icons are hidden
   in the header at that width only; both stay in the footer and on the contact page).
+
+## 2026-12-17 — price examples on the rate pages
+
+- Cash Frenzy and Game Room `/pricing/`: price examples at 6% added after the owner confirmed the math
+  (5,000 points = $300, 10,000 = $600, 20,000 = $1,200, 50,000 = $3,000), plus one price question.
+  Search descriptions now mention the $300 example.
