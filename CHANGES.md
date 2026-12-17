@@ -180,3 +180,18 @@ Search Console shows people reach the Crown Codex site with "crown codex mobi", 
 - Cash Frenzy and Game Room `/pricing/`: price examples at 6% added after the owner confirmed the math
   (5,000 points = $300, 10,000 = $600, 20,000 = $1,200, 50,000 = $3,000), plus one price question.
   Search descriptions now mention the $300 example.
+
+## 2026-12-17 — pages for what people actually type into Google
+
+Google's own search suggestions show people type "vegas sweeps login", "login on web", "agent login",
+"admin login", "backend login", "apk download", "sign up", "promo code" and "customer service phone number",
+and "gameroom777 login" / "gameroom online sign up". Nothing is suggested for "distributor", "credits" or "api".
+So the sites now answer the searches that exist, using only facts already published on each site:
+
+- **Vegas**: new `/vegas-sweeps-login/` (player, web, agent and admin login, sign-up, login not working, 6 questions).
+- **Vegas** titles and descriptions rewritten around those searches: backend page ("Backend Login | Admin and
+  Agent Panel Guide"), play page ("APK Download for Android & iOS"), promo page ("Promo Code? Our 9% Agent
+  Promo, No Code", plus two questions), contact page ("Customer Service Phone & WhatsApp").
+- **Game Room**: new `/gameroom-777-login/` (agent login, how players get a login, password safety, 5 questions).
+- Both new pages are linked from the footer of every page on their site, from the FAQ / official-links pages,
+  and are in the sitemaps.
