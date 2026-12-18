@@ -208,3 +208,16 @@ again using only facts already published on each site:
   agents moving a team). Linked from the footer on every page, the home page, the distributor guide and the
   official-links page.
 - Sitemaps updated (Vegas 15 URLs, Crown Codex 12).
+
+## 2026-12-18 — Vegas blog and AI-search (AEO/GEO) setup
+
+- **Vegas blog** at `/blog/` with three posts aimed at searches Google suggests:
+  - `/blog/sweepstakes-casino-ban-states/` — trending: the nine states with sweepstakes casino laws (bill, signed, in force), with 13 cited sources.
+  - `/blog/how-sweepstakes-games-work/` — the two-coin model, and how agent-run Vegas Sweeps uses credits, agents and distributors.
+  - `/blog/what-are-fish-games/` — how fish table games work, skill versus luck, fish games in the Vegas Sweeps lobby.
+  Each post opens with a short answer, shows a last-updated date, lists its sources and carries `BlogPosting` and `FAQPage` data.
+  Facts about the client come only from the site; outside facts are cited. The ban post says it is not legal advice.
+- **All four sites**: new `/llms.txt` (plain summary of each site's published facts and every page, for AI assistants);
+  `robots.txt` now names the main AI search crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
+  PerplexityBot, Google-Extended, Applebot-Extended, Bingbot) as allowed.
+- Vegas footer links the blog on every page; FAQ links it; sitemap 19 URLs.
