@@ -231,3 +231,10 @@ again using only facts already published on each site:
 - Each post: short-answer box, dated byline, FAQ, Sources list, BlogPosting + FAQPage + BreadcrumbList (Home › Blog › Post) JSON-LD, og:type article.
 - Footer "Blog" link and guides-list entry on every page; contextual links from the admin panel, distributor and games pages; sitemaps and llms.txt updated.
 - Fixed missing files: `icon-512.png` (Organization logo) on all three sites, and the Game Room and Crown Codex share images (`game-room-og.jpg`, `crown-codex-og.jpg`), which were referenced but did not exist.
+
+## 2026-12-18 (round 2) — Six more blog posts
+
+- Game Room: `/blog/how-to-play-bingo/` (75-ball and 90-ball rules; exact chance a line is complete after N calls) and `/blog/how-to-play-blackjack/` (rules, basic strategy table, 3:2 vs 6:5 and soft-17 rule effects, single-deck blackjack chance 4.8%).
+- Cash Frenzy: `/blog/slot-rtp-volatility/` and `/blog/tumble-slots/`.
+- Crown Codex: `/blog/progressive-jackpots/` and `/blog/slot-bonus-features/`.
+- All posts rebuilt so "More from the blog" lists every post; hub titles and descriptions now cover all topics; sitemaps and llms.txt updated; contextual links from the Cash Frenzy home page and the Crown Codex games page.
