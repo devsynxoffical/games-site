@@ -221,3 +221,13 @@ again using only facts already published on each site:
   `robots.txt` now names the main AI search crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
   PerplexityBot, Google-Extended, Applebot-Extended, Bingbot) as allowed.
 - Vegas footer links the blog on every page; FAQ links it; sitemap 19 URLs.
+
+## 2026-12-18 — Blogs for Cash Frenzy, Game Room and Crown Codex
+
+- New `/blog/` hub on each of the three sites (Blog JSON-LD), replacing the old `/blog/` → `/faq/` redirect. Old redirected post URLs are unchanged.
+- Cash Frenzy: `/blog/how-to-play-keno/` (exact keno odds for 1–10 spots, computed from 20-of-80 combinatorics) and `/blog/fish-game-distributor/` (distributor ladder, from facts already on the site).
+- Crown Codex: `/blog/how-crash-games-work/` and `/blog/hold-and-spin-slots/`.
+- Game Room: `/blog/skill-games-2026/` (Pennsylvania ruling and enforcement, Virginia veto; 11 sources) and `/blog/sweepstakes-winnings-taxes/` (2026 1099-MISC $2,000 threshold and 90% loss rule; IRS and legal sources).
+- Each post: short-answer box, dated byline, FAQ, Sources list, BlogPosting + FAQPage + BreadcrumbList (Home › Blog › Post) JSON-LD, og:type article.
+- Footer "Blog" link and guides-list entry on every page; contextual links from the admin panel, distributor and games pages; sitemaps and llms.txt updated.
+- Fixed missing files: `icon-512.png` (Organization logo) on all three sites, and the Game Room and Crown Codex share images (`game-room-og.jpg`, `crown-codex-og.jpg`), which were referenced but did not exist.
