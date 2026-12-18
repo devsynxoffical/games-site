@@ -238,3 +238,9 @@ again using only facts already published on each site:
 - Cash Frenzy: `/blog/slot-rtp-volatility/` and `/blog/tumble-slots/`.
 - Crown Codex: `/blog/progressive-jackpots/` and `/blog/slot-bonus-features/`.
 - All posts rebuilt so "More from the blog" lists every post; hub titles and descriptions now cover all topics; sitemaps and llms.txt updated; contextual links from the Cash Frenzy home page and the Crown Codex games page.
+
+## 2026-12-18 (round 3) — Four more posts, including two on Vegas
+
+- Vegas: `/blog/install-apk-android-safely/` (per-app install permission, Play Protect, fixes; Vegas APK facts) and `/blog/how-to-become-sweepstakes-distributor/` (site facts: accounts, steps, 9% cost examples). Vegas hub now lists 5 posts; links added from the play-online and become-a-distributor pages.
+- Game Room: `/blog/keno-vs-bingo/`. Crown Codex: `/blog/add-website-to-home-screen/` (linked from the official links page).
+- Sitemaps, llms.txt and hub JSON-LD updated.
