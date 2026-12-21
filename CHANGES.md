@@ -244,3 +244,12 @@ again using only facts already published on each site:
 - Vegas: `/blog/install-apk-android-safely/` (per-app install permission, Play Protect, fixes; Vegas APK facts) and `/blog/how-to-become-sweepstakes-distributor/` (site facts: accounts, steps, 9% cost examples). Vegas hub now lists 5 posts; links added from the play-online and become-a-distributor pages.
 - Game Room: `/blog/keno-vs-bingo/`. Crown Codex: `/blog/add-website-to-home-screen/` (linked from the official links page).
 - Sitemaps, llms.txt and hub JSON-LD updated.
+
+## 2026-12-21 — Daily run 1: two posts and a Cash Frenzy image fix
+
+- Cash Frenzy: new post `/blog/slot-paylines-explained/` (fixed vs adjustable lines, line bet × lines, ways to win with 243 = 3^5 and 1,024 = 4^5). Its two examples are real lobby screenshots: a 9-line slot at 0.05 a line (0.45 a spin) and an "All Ways" slot. Hub, "More from the blog" on every post, sitemap and llms.txt updated; link added from the RTP post.
+- Cash Frenzy image fix: the files in `assets/img/fk/cf-*` had been replaced, but alt text, captions, sizes and srcset widths still described the old pictures. For example, "keno board" showed a bonus wheel and "Triple Diamond" showed roulette. All 44 images on 10 pages now have true alt text and real sizes. Captioned pictures were swapped for screenshots that match their text, and the hourly-wheel home slide now shows the wheel.
+- Cash Frenzy admin panel: meta description 95 → 157 characters (it was below 110).
+- Vegas: new post `/blog/sweepstakes-redemption-explained/` (1x playthrough, common 100 SC cash minimum, one-time ID check, reported payout times, how redeems work through agents on Vegas Sweeps, IRS note marked as not tax advice). Hub now lists 6 posts with their own dates; link added from the "how sweepstakes games work" post.
+- Vegas promo page: answers "Vegas Sweeps promo code no deposit" (a live Google suggestion) in the FAQ, the FAQPage markup and the body text. The promo is a price rate for agents, not a no-deposit code.
+- Sitemap `lastmod` updated for every changed page.
