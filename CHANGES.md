@@ -253,3 +253,9 @@ again using only facts already published on each site:
 - Vegas: new post `/blog/sweepstakes-redemption-explained/` (1x playthrough, common 100 SC cash minimum, one-time ID check, reported payout times, how redeems work through agents on Vegas Sweeps, IRS note marked as not tax advice). Hub now lists 6 posts with their own dates; link added from the "how sweepstakes games work" post.
 - Vegas promo page: answers "Vegas Sweeps promo code no deposit" (a live Google suggestion) in the FAQ, the FAQPage markup and the body text. The promo is a price rate for agents, not a no-deposit code.
 - Sitemap `lastmod` updated for every changed page.
+
+## 2026-12-22 — Daily run 2 (Game Room)
+
+- New post `/blog/blackjack-insurance/` on gameroom777distributor.com: "Blackjack Insurance Explained: Should You Take It?" (about 1,190 words). It covers when insurance is offered, a worked 10-bet example, house-edge maths computed per deck count (1 deck 5.9%, 6 decks 7.4%, 8 decks 7.5%), even money vs declining (1.04 vs 1.00 units in a six-deck game), card counting, and myths. Its figure is the Game Room blackjack felt (gr-11), which reads "Blackjack pays 3 to 2 / Dealer must draw to 16 and stand on all 17s / Insurance pays 2 to 1". It has a FAQ, Sources and BlogPosting + FAQPage + BreadcrumbList JSON-LD.
+- Blog hub, sibling "More from the blog" lists, sitemap and llms.txt updated. The how-to-play-blackjack myth line now links to the new post.
+- Admin panel page: the title and H1 no longer promise "float notes", which the page never covered. Now "Game Room Admin Panel | Sub-Agents, Permissions and Logs". Description 108 → 155 characters. Added the FAQ "Where do I log in to the Game Room admin panel?" (HTML + JSON-LD), linking to the login help page.
