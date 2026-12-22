@@ -259,3 +259,15 @@ again using only facts already published on each site:
 - New post `/blog/blackjack-insurance/` on gameroom777distributor.com: "Blackjack Insurance Explained: Should You Take It?" (about 1,190 words). It covers when insurance is offered, a worked 10-bet example, house-edge maths computed per deck count (1 deck 5.9%, 6 decks 7.4%, 8 decks 7.5%), even money vs declining (1.04 vs 1.00 units in a six-deck game), card counting, and myths. Its figure is the Game Room blackjack felt (gr-11), which reads "Blackjack pays 3 to 2 / Dealer must draw to 16 and stand on all 17s / Insurance pays 2 to 1". It has a FAQ, Sources and BlogPosting + FAQPage + BreadcrumbList JSON-LD.
 - Blog hub, sibling "More from the blog" lists, sitemap and llms.txt updated. The how-to-play-blackjack myth line now links to the new post.
 - Admin panel page: the title and H1 no longer promise "float notes", which the page never covered. Now "Game Room Admin Panel | Sub-Agents, Permissions and Logs". Description 108 → 155 characters. Added the FAQ "Where do I log in to the Game Room admin panel?" (HTML + JSON-LD), linking to the login help page.
+
+## 2026-12-22 — Plan Tier A: backend login pages (all four sites)
+
+Based on real US search volumes (OpenSEO): vegas sweeps backend 720/mo, cash frenzy backend 480, gameroom backend 260, plus "backend login" and "agent login" variants. The five original target words (distributor, API, credits, agents and distributor) each get under 10 searches a month.
+
+- Each backend page gets a "Short answer" box (with its CSS) under the intro. It only restates the login facts the page already gives.
+- Cash Frenzy backend: title "Cash Frenzy Backend Login | Agent Panel, Loads & Redeems", H1 now "Cash Frenzy Backend Login", new 152-character description.
+- Game Room backend: title "Gameroom Backend Login | Game Room 777 Agent Panel" (both spellings), new 155-character description.
+- Crown Codex backend: title "Crown Codex Backend Login | Agent Panel & Credits", H1 "Crown Codex Backend Login: agent guide", new description.
+- Vegas backend: H1 "Vegas Sweeps backend login and agent panel". The answer box also names the "Vegas Sweep backend" spelling.
+- Crown Codex home: description now names backend login and admin panel (the home page has 338 impressions at position 10.1).
+- llms.txt and sitemap lastmod updated.
