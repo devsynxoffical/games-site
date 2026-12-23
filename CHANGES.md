@@ -282,3 +282,25 @@ Based on real US search volumes (OpenSEO): vegas sweeps backend 720/mo, cash fre
 - Links in: the home download box, the backend FAQ ("Is the Cash Frenzy backend an app I download?"), the official-link page FAQ, and the footer of every Cash Frenzy page (guides count 9 → 10).
 - `/cash-frenzy-official-links/`: short-answer box for "cash frenzy login" (720/mo) and "cash frenzy online" (1,000/mo); a new FAQ "Is there a Cash Frenzy APK?" (HTML and JSON-LD).
 - Sitemap lastmod and llms.txt updated.
+
+## 2026-12-23 — Full fix pass on all four sites (SEO, AEO, GEO, trust, accessibility)
+
+- **AEO, short answers:** a "Short answer" box plus a visible "Updated 23 December 2026" line on 32 money pages that lacked one. Every answer only restates facts already published on that page.
+  - Vegas (11): home, become distributor, buy credits, play online, pricing, API, credits and points, login, official links, 9% promo, sign up.
+  - Cash Frenzy (6): home, buy credits, admin panel, API, distributor, pricing.
+  - Game Room (7): home, buy credits, admin panel, API, distributor, 777 login, pricing.
+  - Crown Codex (8): home, buy credits, admin panel, API, distributor, games, official links, AceBook.
+- **Vegas home FAQ:** 6 questions as a visible FAQ and FAQPage JSON-LD (the home page had none).
+- **Freshness (GEO):** dateModified on a WebPage, AboutPage or ContactPage node on every non-blog page (today for pages changed today, otherwise the last git commit date).
+- **Trust:** new `/privacy/` page on all four sites, describing only what the code really does.
+  - Cash Frenzy, Game Room, Crown Codex: no cookies, no analytics, the live chat (fields sent to the Gamebridge API chat service, "gbchat" local-storage ID), messaging apps, server logs.
+  - Vegas: Google Fonts instead of the chat.
+  - The plain-text footer line "PrivacyTermsRefundsCookies" on Cash Frenzy, Game Room and Crown Codex is now real Privacy and Cookies links; Vegas has a footer link. Terms and refund pages need the client's own policy, so they are not invented.
+- **Crown Codex CTR rewrites** of titles and descriptions: distributor, buy credits, admin panel, API integration (the pages with impressions and no clicks).
+- Capital letter after "Short answer:" in the existing boxes.
+- **Accessibility (Lighthouse 92–96 → 100):**
+  - Dark text on the WhatsApp-green header button and on Game Room's coloured contact cards.
+  - 24 px tap targets for the hero slider dots.
+  - Correct width and height on the Cash Frenzy promo image (1600×716).
+  - Underlined Vegas footer privacy link.
+- **Lighthouse (local, mobile):** performance 92–100, SEO 100, best practices 100.
