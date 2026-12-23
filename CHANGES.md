@@ -271,3 +271,14 @@ Based on real US search volumes (OpenSEO): vegas sweeps backend 720/mo, cash fre
 - Vegas backend: H1 "Vegas Sweeps backend login and agent panel". The answer box also names the "Vegas Sweep backend" spelling.
 - Crown Codex home: description now names backend login and admin panel (the home page has 338 impressions at position 10.1).
 - llms.txt and sitemap lastmod updated.
+
+## 2026-12-23 — Daily run 3 (Cash Frenzy): APK and download page
+
+- NEW `/cash-frenzy-apk-download/` — "Cash Frenzy APK Download | Android, iPhone & Browser" for the biggest Cash Frenzy searches outside the brand name (cash frenzy apk 1,900/mo, cash frenzy 777 apk 480, download 590, 777 download 320, app 390).
+  - Short answer box; a device table (Android / iPhone / computer / agents); safe Android install steps; the iPhone Home Screen tip; how to tell the free SpinX app-store game apart; spotting fake APKs; the agent "no download" note.
+  - 6-question FAQ with FAQPage JSON-LD; BreadcrumbList; cited Sources (Malwarebytes, Android Central, App Store listing, Apple iPhone User Guide).
+  - Says plainly that we are a distributor, not the studio, and that we host no APK files. The only game link is the player page the site already publishes (www.cashfrenzy777.com/m).
+  - Image: cf-7 (Ultimate Fire Link on a phone), checked against its alt text.
+- Links in: the home download box, the backend FAQ ("Is the Cash Frenzy backend an app I download?"), the official-link page FAQ, and the footer of every Cash Frenzy page (guides count 9 → 10).
+- `/cash-frenzy-official-links/`: short-answer box for "cash frenzy login" (720/mo) and "cash frenzy online" (1,000/mo); a new FAQ "Is there a Cash Frenzy APK?" (HTML and JSON-LD).
+- Sitemap lastmod and llms.txt updated.
