@@ -304,3 +304,11 @@ Based on real US search volumes (OpenSEO): vegas sweeps backend 720/mo, cash fre
   - Correct width and height on the Cash Frenzy promo image (1600×716).
   - Underlined Vegas footer privacy link.
 - **Lighthouse (local, mobile):** performance 92–100, SEO 100, best practices 100.
+
+## 2026-12-24 — Daily run 4 (Crown Codex): login page, credits and API pages strengthened
+
+- New page `/crown-codex-login/` ("Crown Codex Login | Agent Backend & Player Sign-In Links"). It targets "crown codex backend login" (Search Console average position 14.1; the home page ranks 9.4 for it) and "crowncodex backend login". It covers the two login links the site already publishes (agent panel zadkp.crowncodex.mobi, player page www.crowncodex.mobi), first sign-in steps, player logins, password resets by level and login safety. Short answer, visible updated date, 6 FAQs with FAQPage, BreadcrumbList, WebPage with dateModified.
+- Linked from the home download box, the backend page FAQ, the official links page, the FAQ page and the footer guide list on every page (guides 10 → 11). Sitemap and llms.txt updated.
+- Rank fix: on 23 Dec the FAQ page outranked the dedicated pages for "crown codex credits" and "crown codex api". The FAQ answers now link to `/buy-crown-codex-credits/` and `/crown-codex-api-integration/` with keyword anchors. Each page gets two new questions people search (where and who buys credits; what the API does and how setup works), in both the visible FAQ and FAQPage data.
+- Updated date and dateModified refreshed on the edited pages.
+- Thursday CTR check: no page has 100+ impressions with CTR under 1% at a position under 15, so no titles changed.
