@@ -321,3 +321,13 @@ Diagnosis: Google has indexed the main pages, but its copies of backend, admin p
 - NEW /gameroom-777-online/: how players get in, lobby table and 5 screenshots checked against captions, download safety note (no app or APK hosted), agent section, 6 FAQs with FAQPage LD.
 - /gameroom-777-login/: agent login step by step, sign up through an agent, who-resets-which-password table, sub-agent logins, 3 more FAQs (8 total, LD in sync).
 - Footer guide list on all 20 pages adds the online page (count 9 → 10); backend FAQ links it; sitemap and llms.txt updated.
+
+## 2026-12-24 — Cash Frenzy push (user request: same treatment as Game Room)
+
+Diagnosis: 7 pages indexed; official links, APK, FAQ, pricing and contact not indexed; no Search Console positions yet; home title and H1 lacked "777"; 41 keyword-stuffed sentence lead-ins ("Inside Cash Frenzy, …", "Cash Frenzy works like this: …", "For Cash Frenzy agents, …") on 8 pages.
+
+- Removed all 41 stuffed lead-ins (visible text and FAQ JSON-LD changed identically).
+- Home: title "Cash Frenzy 777 Distributor | Agent Backend & Credits"; H1 "Cash Frenzy 777 Distributor for agents and distributors"; new "player and agent guides" section (login, games, official link, APK, rate, FAQ).
+- NEW /cash-frenzy-login/: two-logins table, agent login steps, player login, not the SpinX Slots Casino app, password reset table, staff safety, 6 FAQs. The agent address is not repeated (open client question).
+- NEW /cash-frenzy-games/: lobby table, slots, fish and keno, roulette and table-style games, hourly wheel and jackpots, 9 screenshots checked against captions, 6 FAQs. No game totals (the site's counts disagree; waiting on client).
+- Footer guide list on all 21 pages (10 → 12); official links page links both new pages; sitemap and llms.txt updated.
