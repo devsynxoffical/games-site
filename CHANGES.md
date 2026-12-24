@@ -312,3 +312,12 @@ Based on real US search volumes (OpenSEO): vegas sweeps backend 720/mo, cash fre
 - Rank fix: on 23 Dec the FAQ page outranked the dedicated pages for "crown codex credits" and "crown codex api". The FAQ answers now link to `/buy-crown-codex-credits/` and `/crown-codex-api-integration/` with keyword anchors. Each page gets two new questions people search (where and who buys credits; what the API does and how setup works), in both the visible FAQ and FAQPage data.
 - Updated date and dateModified refreshed on the edited pages.
 - Thursday CTR check: no page has 100+ impressions with CTR under 1% at a position under 15, so no titles changed.
+
+## 2026-12-24 — Game Room push (user request: site not performing)
+
+Diagnosis: Google has indexed the main pages, but its copies of backend, admin panel and credits are from 20–26 Nov, before the later fixes. The home page never said "Gameroom 777" or "Gameroom Online", although the logo says Gameroom Online. No page targeted "game room online". /faq/, /pricing/, /about/ and 5 blog posts are not indexed yet.
+
+- Home: title "Gameroom 777 Distributor | Game Room Agent Backend & Credits"; H1 "Become a Game Room 777 Distributor"; short answer names the spellings; guide grid grows from 5 to 9 cards (Gameroom Online, login, rate, FAQ).
+- NEW /gameroom-777-online/: how players get in, lobby table and 5 screenshots checked against captions, download safety note (no app or APK hosted), agent section, 6 FAQs with FAQPage LD.
+- /gameroom-777-login/: agent login step by step, sign up through an agent, who-resets-which-password table, sub-agent logins, 3 more FAQs (8 total, LD in sync).
+- Footer guide list on all 20 pages adds the online page (count 9 → 10); backend FAQ links it; sitemap and llms.txt updated.
