@@ -348,3 +348,12 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Home: guide list link "Crown Codex backend login". Home title unchanged (it holds "crown codex distributor" at 8.7).
 - Vegas: "Buy Vegas Sweeps Credits | Prepaid Recharge Steps for Agents" (was "Buying …"); "Vegas Sweeps Distributor | Become an Agent or Distributor"; H1s to match.
 - Cash Frenzy: admin panel and API titles/H1s now lead with the keyword ("Cash Frenzy Admin Panel | Helper Logins, Points & Access", "Cash Frenzy API Integration | Auto Sign-Ups & Point Loads").
+
+## 2026-12-25 — Image sections on blog posts and content pages (user request)
+
+- Added a `div.pics` image section: 2 or 3 captioned figures in a responsive grid, or a "tall" pair for phone screenshots, placed mid-article before a content heading. It went on every blog post that had fewer than 2 images and on the login, official-links, APK, FAQ, pricing and about pages that had none or one. 37 pages across the 4 sites.
+- Images are each site's own game screenshots, checked against their alt text and captions on contact sheets. No image repeats one already on the same page. Captions describe only what is shown.
+- Blog index pages on all 4 sites: every post card now has a thumbnail (the post's own lead image) in a card layout on desktop, stacked on mobile.
+- Vegas: the washed-out Octagon Keno screenshot was swapped for brighter shots in the new sections; the FAQ image row sits in the content, not the hero.
+- dateModified updated on the changed pages.
+- Rule for all future pages and posts: lead image + `.pics` section + blog index thumbnail. It is in plan-progress.md and the daily scheduled task.
