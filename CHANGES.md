@@ -331,3 +331,10 @@ Diagnosis: 7 pages indexed; official links, APK, FAQ, pricing and contact not in
 - NEW /cash-frenzy-login/: two-logins table, agent login steps, player login, not the SpinX Slots Casino app, password reset table, staff safety, 6 FAQs. The agent address is not repeated (open client question).
 - NEW /cash-frenzy-games/: lobby table, slots, fish and keno, roulette and table-style games, hourly wheel and jackpots, 9 screenshots checked against captions, 6 FAQs. No game totals (the site's counts disagree; waiting on client).
 - Footer guide list on all 21 pages (10 → 12); official links page links both new pages; sitemap and llms.txt updated.
+
+## 2026-12-25 — Daily run (Friday, Vegas Sweeps)
+
+- NEW /vegas-sweeps-download/: official download (m.lasvegassweeps.com), Android APK steps (about 60 MB), iPhone steps (Safari, trust the profile), app vs browser table, install fixes, fake-APK safety, agents need no app, 6 FAQs with FAQPage LD. No APK hosted. "777" wording left out until the client confirms "Vegas Sweeps 777" is the same game. The apk-2/apk-3 store-style images were not used.
+- /play-vegas-sweeps-online/: refocused on browser play (title "Play Vegas Sweeps Online | Browser Play, Login & Points", description, lead, short answer). The install steps moved to the download page, so the two pages no longer compete for "download/APK".
+- Friday refresh: /blog/sweepstakes-redemption-explained/ (Search Console: "how to redeem sweeps coins", position 33.5): H2 now "How to redeem Sweeps Coins, step by step", new FAQ (visible + LD), updated date, dateModified.
+- Links to the download page: footer guide list on all 24 pages, home player box, backend FAQ (visible + LD), official links page, APK safety post. Sitemap and llms.txt updated.
