@@ -338,3 +338,13 @@ Diagnosis: 7 pages indexed; official links, APK, FAQ, pricing and contact not in
 - /play-vegas-sweeps-online/: refocused on browser play (title "Play Vegas Sweeps Online | Browser Play, Login & Points", description, lead, short answer). The install steps moved to the download page, so the two pages no longer compete for "download/APK".
 - Friday refresh: /blog/sweepstakes-redemption-explained/ (Search Console: "how to redeem sweeps coins", position 33.5): H2 now "How to redeem Sweeps Coins, step by step", new FAQ (visible + LD), updated date, dateModified.
 - Links to the download page: footer guide list on all 24 pages, home player box, backend FAQ (visible + LD), official links page, APK safety post. Sitemap and llms.txt updated.
+
+## 2026-12-25 — Keyword pages that dropped, plus other keyword pages (user request)
+
+Search Console (25 Nov – 22 Dec, query × page) showed Google switching between the Crown Codex home page and the dedicated pages for the same keywords (backend: home 11.6 vs backend page 13.8; agent and distributor: home 8.6 vs distributor page 10.8). Each keyword now has one clear page:
+- /crown-codex-backend/: title "Crown Codex Backend | Agent Backend Login & Panel Guide", H1 "Crown Codex Backend: agent login and panel guide", new description, new FAQ "How do I log in to the Crown Codex backend?" (visible + LD), updated date.
+- /crown-codex-distributor/: title "Crown Codex Agent and Distributor | Levels & How to Start", H1 to match, new description, new FAQ on agent vs distributor (visible + LD), breadcrumb "Agent and Distributor", top menu "Agent & Distributor" on every page, footer and home link text "Crown Codex agent and distributor".
+- Admin panel, credits and API pages: H1s now start with the exact keyword ("Crown Codex Admin Panel", "Crown Codex Credits", "Crown Codex API"); the API H1 no longer repeats "agent and distributor". Updated dates.
+- Home: guide list link "Crown Codex backend login". Home title unchanged (it holds "crown codex distributor" at 8.7).
+- Vegas: "Buy Vegas Sweeps Credits | Prepaid Recharge Steps for Agents" (was "Buying …"); "Vegas Sweeps Distributor | Become an Agent or Distributor"; H1s to match.
+- Cash Frenzy: admin panel and API titles/H1s now lead with the keyword ("Cash Frenzy Admin Panel | Helper Logins, Points & Access", "Cash Frenzy API Integration | Auto Sign-Ups & Point Loads").
