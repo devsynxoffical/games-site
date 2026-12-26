@@ -377,3 +377,9 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - OpenSEO audit (new account): site ranked for 1 keyword; pages targeted zero-volume terms; 15 of 24 pages "Discovered - currently not indexed".
 - Retitled to searched terms: home (Gameroom 777 Online Distributor), /gameroom-777-login/ (Gameroom Login), /gameroom-777-online/ (Play Game Room 777 Online), /gameroom-777-download/ (Gameroom APK).
 - New /game-room-games/ (game room games / gameroom games): every lobby game type with real screens, FAQ schema. Linked from home, the online page and every footer.
+
+## 2026-12-26 (searched keywords + trending posts, 3 sites)
+- OpenSEO volumes (new account): vegas sweeps 4,400; vegas sweeps backend 720; cash frenzy 777 8,100; cash frenzy login 720; sweepstakes casino no deposit bonus 2,400 (KD 6); what is a sweepstakes casino 390.
+- Retitled: Vegas home (Vegas Sweeps Distributor | Login, Download & Agent Credits), Vegas fish post (Fish Table Games), Cash Frenzy home (Cash Frenzy 777 Distributor | Login, APK & Agent Credits).
+- "Popular guides" section on the Vegas, Cash Frenzy and Crown Codex home pages, linking the pages Google has not indexed yet.
+- New posts: Crown Codex /blog/what-is-a-sweepstakes-casino/, Vegas /blog/sweepstakes-casino-no-deposit-bonus/ (cited, no operator bonus amounts), with blog index cards and links from related pages.
