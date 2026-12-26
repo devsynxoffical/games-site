@@ -357,3 +357,8 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Vegas: the washed-out Octagon Keno screenshot was swapped for brighter shots in the new sections; the FAQ image row sits in the content, not the hero.
 - dateModified updated on the changed pages.
 - Rule for all future pages and posts: lead image + `.pics` section + blog index thumbnail. It is in plan-progress.md and the daily scheduled task.
+
+## 2026-12-26 — Game Room daily run
+- NEW `/gameroom-777-download/` (Gameroom 777 download, Game Room APK, Game Room app). The site publishes no app or download link, so the page says so, hosts and names no file, and explains how players get the game through their agent: home screen steps for iPhone and Android, APK safety checks, fake download warnings, and a note that agents need no download. Lead image plus a phone-screenshot pair, FAQ + FAQPage JSON-LD, BreadcrumbList, WebPage dateModified, cited sources.
+- `/game-room-admin-panel/`: new FAQ for the Search Console query "admin room" (visible + JSON-LD), updated date.
+- Links to the new page: home guide card, footer guide list (all pages), backend FAQ, Gameroom Online page, login page, admin panel FAQ. Sitemap and llms.txt updated.
