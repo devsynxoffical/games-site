@@ -372,3 +372,8 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Vegas Sweeps: new /tennessee-sweepstakes-laws/ (SB 2136 ban), /north-carolina-sweepstakes-laws/ (G.S. 14-306.4 machine ban, online grey area), hub /sweepstakes-laws-by-state/. Hub in the footer of all pages and in the home download note.
 - Cash Frenzy: new /florida-sweepstakes-laws/ (AG lawsuits, 2013 internet café ban), /indiana-sweepstakes-laws/ (HEA 1052 ban), hub /sweepstakes-laws-by-state/. Hub in the footer of all pages and the home link row.
 - Cited, dated sources; not-legal-advice note; FAQ schema; lead image + pics block. Sitemaps and llms.txt updated.
+
+## 2026-12-26 (Game Room audit fixes)
+- OpenSEO audit (new account): site ranked for 1 keyword; pages targeted zero-volume terms; 15 of 24 pages "Discovered - currently not indexed".
+- Retitled to searched terms: home (Gameroom 777 Online Distributor), /gameroom-777-login/ (Gameroom Login), /gameroom-777-online/ (Play Game Room 777 Online), /gameroom-777-download/ (Gameroom APK).
+- New /game-room-games/ (game room games / gameroom games): every lobby game type with real screens, FAQ schema. Linked from home, the online page and every footer.
