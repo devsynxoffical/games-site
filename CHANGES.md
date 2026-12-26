@@ -367,3 +367,8 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Crown Codex: new /california-sweepstakes-laws/ (AB 831 ban), /new-york-sweepstakes-laws/ (Chapter 605 ban), hub /sweepstakes-laws-by-state/. Hub linked from the footer of all pages and from the home download note.
 - Game Room: new /texas-sweepstakes-laws/ (grey area online, eight-liner rules), /oklahoma-sweepstakes-laws/ (SB 1589 ban), hub /sweepstakes-laws-by-state/. Hub linked from the footer of all pages and a home card.
 - Every legal fact has a cited, dated source; "not legal advice" note, FAQ schema, breadcrumbs, lead image + pics block on each page. Sitemaps and llms.txt updated.
+
+## 2026-12-26 (batch 2): state law guides
+- Vegas Sweeps: new /tennessee-sweepstakes-laws/ (SB 2136 ban), /north-carolina-sweepstakes-laws/ (G.S. 14-306.4 machine ban, online grey area), hub /sweepstakes-laws-by-state/. Hub in the footer of all pages and in the home download note.
+- Cash Frenzy: new /florida-sweepstakes-laws/ (AG lawsuits, 2013 internet café ban), /indiana-sweepstakes-laws/ (HEA 1052 ban), hub /sweepstakes-laws-by-state/. Hub in the footer of all pages and the home link row.
+- Cited, dated sources; not-legal-advice note; FAQ schema; lead image + pics block. Sitemaps and llms.txt updated.
