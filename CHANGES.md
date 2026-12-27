@@ -383,3 +383,8 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Retitled: Vegas home (Vegas Sweeps Distributor | Login, Download & Agent Credits), Vegas fish post (Fish Table Games), Cash Frenzy home (Cash Frenzy 777 Distributor | Login, APK & Agent Credits).
 - "Popular guides" section on the Vegas, Cash Frenzy and Crown Codex home pages, linking the pages Google has not indexed yet.
 - New posts: Crown Codex /blog/what-is-a-sweepstakes-casino/, Vegas /blog/sweepstakes-casino-no-deposit-bonus/ (cited, no operator bonus amounts), with blog index cards and links from related pages.
+
+## 2026-12-27 (daily: five state guides chosen by search volume)
+- OpenSEO volumes (new1): skill games pennsylvania 390, skill games virginia 210, georgia coam 110, sweepstakes casinos kentucky 70; most "<state> sweepstakes laws" terms ~10/mo.
+- New: Game Room /georgia-sweepstakes-laws/ (COAM rules), Vegas /virginia-sweepstakes-laws/ and /kentucky-sweepstakes-laws/, Cash Frenzy /pennsylvania-sweepstakes-laws/, Crown Codex /new-jersey-sweepstakes-laws/. Cited, FAQ schema, lead image + pics block.
+- Hubs, home "Popular guides" sections, sitemaps and llms.txt updated. Cash Frenzy sign-up page skipped ("cash frenzy sign up" 10/mo).
