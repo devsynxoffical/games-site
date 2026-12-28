@@ -393,3 +393,6 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - OpenSEO volumes (new1): illinois video gaming 170, skill games ohio 70, south carolina sweepstakes 50, louisiana sweepstakes 20; Missouri no data.
 - New: Cash Frenzy /ohio-sweepstakes-laws/ and /illinois-sweepstakes-laws/, Vegas /south-carolina-sweepstakes-laws/, Game Room /louisiana-sweepstakes-laws/, Crown Codex /missouri-sweepstakes-laws/. Cited, FAQ schema, lead image + pics block.
 - Hubs, sitemaps and llms.txt updated.
+
+## 2026-12-28 (2)
+- Game Room Texas page retitled to match real searches: "are game rooms legal in texas" (170/mo) and "eight liners" (140/mo).
