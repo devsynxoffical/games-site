@@ -388,3 +388,8 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - OpenSEO volumes (new1): skill games pennsylvania 390, skill games virginia 210, georgia coam 110, sweepstakes casinos kentucky 70; most "<state> sweepstakes laws" terms ~10/mo.
 - New: Game Room /georgia-sweepstakes-laws/ (COAM rules), Vegas /virginia-sweepstakes-laws/ and /kentucky-sweepstakes-laws/, Cash Frenzy /pennsylvania-sweepstakes-laws/, Crown Codex /new-jersey-sweepstakes-laws/. Cited, FAQ schema, lead image + pics block.
 - Hubs, home "Popular guides" sections, sitemaps and llms.txt updated. Cash Frenzy sign-up page skipped ("cash frenzy sign up" 10/mo).
+
+## 2026-12-28 (daily: five more state guides)
+- OpenSEO volumes (new1): illinois video gaming 170, skill games ohio 70, south carolina sweepstakes 50, louisiana sweepstakes 20; Missouri no data.
+- New: Cash Frenzy /ohio-sweepstakes-laws/ and /illinois-sweepstakes-laws/, Vegas /south-carolina-sweepstakes-laws/, Game Room /louisiana-sweepstakes-laws/, Crown Codex /missouri-sweepstakes-laws/. Cited, FAQ schema, lead image + pics block.
+- Hubs, sitemaps and llms.txt updated.
