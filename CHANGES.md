@@ -396,3 +396,10 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 
 ## 2026-12-28 (2)
 - Game Room Texas page retitled to match real searches: "are game rooms legal in texas" (170/mo) and "eight liners" (140/mo).
+
+## 2026-12-29 (daily run)
+- Vegas Sweep: /vegas-sweeps-login/ retitled for "vegas sweeps login" (720/mo) and "lasvegassweeps login"; tall phone-screenshot pair added; new /alabama-sweepstakes-laws/ (14 cited sources), added to the state hub.
+- Cash Frenzy: new /michigan-sweepstakes-laws/ (12 cited sources, mostly MGCB releases), added to the state hub.
+- Crown Codex: new /arizona-sweepstakes-laws/ (8 cited sources, ADG releases), added to the state hub.
+- Game Room: home page "Popular guides" section linking the online, download, games, Texas, Louisiana and Georgia pages and two bingo posts.
+- Sitemaps and llms.txt updated. All state pages say they are not legal advice.
