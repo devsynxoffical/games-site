@@ -403,3 +403,7 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Crown Codex: new /arizona-sweepstakes-laws/ (8 cited sources, ADG releases), added to the state hub.
 - Game Room: home page "Popular guides" section linking the online, download, games, Texas, Louisiana and Georgia pages and two bingo posts.
 - Sitemaps and llms.txt updated. All state pages say they are not legal advice.
+
+## 2026-12-29 (2): Game Room keyword push
+- New /fish-table-games-online/ for "online fish table" (390/mo), "fish table game online" (320) and "fish table games" (880): how a round works, the on-screen Auto, Lock and Speed buttons, skill vs luck, 4 cited sources, real Game Room screens. Linked from the home page "Popular guides" and from /game-room-games/.
+- Home retitled to lead with "Gameroom777" (18,100/mo) and "Game Room 777" (12,100/mo).
