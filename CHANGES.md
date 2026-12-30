@@ -407,3 +407,9 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 ## 2026-12-29 (2): Game Room keyword push
 - New /fish-table-games-online/ for "online fish table" (390/mo), "fish table game online" (320) and "fish table games" (880): how a round works, the on-screen Auto, Lock and Speed buttons, skill vs luck, 4 cited sources, real Game Room screens. Linked from the home page "Popular guides" and from /game-room-games/.
 - Home retitled to lead with "Gameroom777" (18,100/mo) and "Game Room 777" (12,100/mo).
+
+## 2026-12-30 (daily run)
+- Crown Codex: new /crown-codex-agent/ for "crown codex agent" / "crowncodex agent" (about 250 impressions a week in GSC spread over 14 pages, best position 21). Restates only site facts; linked from the home page and the agent-and-distributor page. Includes a "Crown Codex APK" answer (browser only, no download).
+- Game Room: /blog/skill-games-2026/ retitled "Skill Games Explained: Pennsylvania and Virginia (2026)" for "skill games" (6,600/mo); H1 and blog links updated.
+- Vegas: /blog/sweepstakes-redemption-explained/ retitled "How to Redeem Sweeps Coins: Minimums and Wait Times" to match the queries it already shows for ("how to redeem sweeps coins" at 31.8); H1, blog index and links updated.
+- Cash Frenzy: /cash-frenzy-official-links/ retitled "Cash Frenzy 777 Online | Official Play Link & Agent Login" for "cash frenzy online" (1,000/mo) and "cash frenzy 777 online" (210/mo).
