@@ -426,3 +426,7 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Game Room /blog/blackjack-double-down-split/ (cited; linked from how-to-play-blackjack).
 - Cash Frenzy /blog/how-to-play-roulette/ (cited).
 - Vegas /blog/sweepstakes-casino-id-verification/ (cited; linked from the redemption post).
+
+## 2026-12-31 (4): Services and Industries pages, new menu buttons
+- New /services/ (every service with its guide) and /industries/ ("Who we work with") on all four sites, site facts only.
+- Menu: Services, Industries and Blog buttons added on every page of all four sites. Cash Frenzy menu label "Become a Distributor" shortened to "Distributor" so the menu fits on one line.
