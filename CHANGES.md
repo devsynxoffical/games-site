@@ -413,3 +413,7 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Game Room: /blog/skill-games-2026/ retitled "Skill Games Explained: Pennsylvania and Virginia (2026)" for "skill games" (6,600/mo); H1 and blog links updated.
 - Vegas: /blog/sweepstakes-redemption-explained/ retitled "How to Redeem Sweeps Coins: Minimums and Wait Times" to match the queries it already shows for ("how to redeem sweeps coins" at 31.8); H1, blog index and links updated.
 - Cash Frenzy: /cash-frenzy-official-links/ retitled "Cash Frenzy 777 Online | Official Play Link & Agent Login" for "cash frenzy online" (1,000/mo) and "cash frenzy 777 online" (210/mo).
+
+## 2026-12-31 (Thursday CTR rule)
+- Crown Codex home: new title "Crown Codex Backend Login, Admin Panel & Agent Credits" and description naming zadkp.crowncodex.mobi. Reason: 1,652 impressions in 28 days, CTR 0.42%, position 13.2; it ranks 5.2 for "crown codex backend login", 7.9 for "crown codex backend" and 9.9 for "crown codex admin panel". Compare on 14 Jan.
+- Cash Frenzy home: "Cash Frenzy 777 Online" card in the popular guides block, linking /cash-frenzy-official-links/.
