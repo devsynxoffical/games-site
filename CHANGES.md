@@ -421,3 +421,8 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 ## 2026-12-31 (2): three state law guides
 - Game Room: /arkansas-sweepstakes-laws/ and /new-mexico-sweepstakes-laws/ (cited, dated, from out/states/A.md; UNCONFIRMED items left out). Hub updated; home popular block links Arkansas and New Mexico.
 - Crown Codex: /colorado-sweepstakes-laws/ (from out/states/D.md). Hub updated; the "on the way" line removed. All planned state guides are now built.
+
+## 2026-12-31 (3): three blog posts
+- Game Room /blog/blackjack-double-down-split/ (cited; linked from how-to-play-blackjack).
+- Cash Frenzy /blog/how-to-play-roulette/ (cited).
+- Vegas /blog/sweepstakes-casino-id-verification/ (cited; linked from the redemption post).
