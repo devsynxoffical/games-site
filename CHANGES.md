@@ -417,3 +417,7 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 ## 2026-12-31 (Thursday CTR rule)
 - Crown Codex home: new title "Crown Codex Backend Login, Admin Panel & Agent Credits" and description naming zadkp.crowncodex.mobi. Reason: 1,652 impressions in 28 days, CTR 0.42%, position 13.2; it ranks 5.2 for "crown codex backend login", 7.9 for "crown codex backend" and 9.9 for "crown codex admin panel". Compare on 14 Jan.
 - Cash Frenzy home: "Cash Frenzy 777 Online" card in the popular guides block, linking /cash-frenzy-official-links/.
+
+## 2026-12-31 (2): three state law guides
+- Game Room: /arkansas-sweepstakes-laws/ and /new-mexico-sweepstakes-laws/ (cited, dated, from out/states/A.md; UNCONFIRMED items left out). Hub updated; home popular block links Arkansas and New Mexico.
+- Crown Codex: /colorado-sweepstakes-laws/ (from out/states/D.md). Hub updated; the "on the way" line removed. All planned state guides are now built.
