@@ -430,3 +430,8 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 ## 2026-12-31 (4): Services and Industries pages, new menu buttons
 - New /services/ (every service with its guide) and /industries/ ("Who we work with") on all four sites, site facts only.
 - Menu: Services, Industries and Blog buttons added on every page of all four sites. Cash Frenzy menu label "Become a Distributor" shortened to "Distributor" so the menu fits on one line.
+
+## 2027-01-01: monthly Lighthouse + query refresh
+- Lighthouse (mobile, 8 pages): performance 92-100; accessibility, best practices and SEO 100 on every page. No fixes needed.
+- Vegas South Carolina page retitled for "south carolina gambling laws"; redemption post H2/FAQ now match "how long do sweepstakes casino redemptions take".
+- Crown Codex credits page: FAQ "Is there a Crown Codex promo?" (we publish no promo codes; rate sent privately), for "crown codex promo" searches.
