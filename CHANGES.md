@@ -435,3 +435,7 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 - Lighthouse (mobile, 8 pages): performance 92-100; accessibility, best practices and SEO 100 on every page. No fixes needed.
 - Vegas South Carolina page retitled for "south carolina gambling laws"; redemption post H2/FAQ now match "how long do sweepstakes casino redemptions take".
 - Crown Codex credits page: FAQ "Is there a Crown Codex promo?" (we publish no promo codes; rate sent privately), for "crown codex promo" searches.
+
+## 2027-01-01 (2): site maps
+- New HTML site map page /sitemap/ on all four sites (every page grouped: start here, game guides, state law guides, blog), linked from every page's footer.
+- sitemap.xml on all four sites now includes image entries (image sitemap namespace) for each page's own images, and the /sitemap/ page. Same lastmod values as before.
