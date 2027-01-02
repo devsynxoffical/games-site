@@ -439,3 +439,10 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 ## 2027-01-01 (2): site maps
 - New HTML site map page /sitemap/ on all four sites (every page grouped: start here, game guides, state law guides, blog), linked from every page's footer.
 - sitemap.xml on all four sites now includes image entries (image sitemap namespace) for each page's own images, and the /sitemap/ page. Same lastmod values as before.
+
+## 2027-01-01 (3): internal linking
+- 33 priority-1 body links on all four sites (indexed pages now link to unindexed money pages). Crown Codex home: "Learn more" anchors made descriptive; title and description now target "Crown Codex distributor" so the backend, admin panel and credits pages stop losing to the home page.
+- 24 priority-2 links: game guides to their games pages, money pages to the state-law hubs, new Oklahoma (Game Room), Michigan (Cash Frenzy) and Colorado (Crown Codex) cards on the home pages.
+
+## 2027-01-02: Vegas Virginia refresh
+- /virginia-sweepstakes-laws/ retitled "Virginia Gambling Laws: Skill Games, Slots and Sweepstakes" (it ranks 3-7 for "virginia gambling laws"). New cited section and FAQ "Are slot machines legal in Virginia?" (only in licensed casinos regulated by the Virginia Lottery Board), 3 new sources, updated date, site map page and sitemap lastmod.
