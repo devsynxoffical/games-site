@@ -1,0 +1,1802 @@
+{
+ "gameroom": {
+  "pages": 34,
+  "sm": 34,
+  "sm_missing": [],
+  "sm_bad": [],
+  "sm_stale": [
+   "/",
+   "/buy-game-room-credits/",
+   "/game-room-admin-panel/",
+   "/game-room-backend/",
+   "/game-room-distributor/",
+   "/game-room-api-integration/",
+   "/faq/",
+   "/about/",
+   "/contact/",
+   "/pricing/",
+   "/gameroom-777-login/",
+   "/blog/",
+   "/blog/skill-games-2026/",
+   "/blog/sweepstakes-winnings-taxes/",
+   "/blog/how-to-play-bingo/",
+   "/blog/how-to-play-blackjack/",
+   "/blog/keno-vs-bingo/",
+   "/blog/blackjack-insurance/",
+   "/privacy/",
+   "/gameroom-777-online/",
+   "/gameroom-777-download/",
+   "/sweepstakes-laws-by-state/",
+   "/texas-sweepstakes-laws/",
+   "/oklahoma-sweepstakes-laws/",
+   "/game-room-games/",
+   "/georgia-sweepstakes-laws/",
+   "/louisiana-sweepstakes-laws/",
+   "/fish-table-games-online/",
+   "/arkansas-sweepstakes-laws/",
+   "/new-mexico-sweepstakes-laws/",
+   "/blog/blackjack-double-down-split/",
+   "/services/",
+   "/industries/"
+  ],
+  "ai": {
+   "GPTBot": true,
+   "OAI-SearchBot": true,
+   "ClaudeBot": true,
+   "PerplexityBot": true,
+   "Google-Extended": true
+  },
+  "sitemap_in_robots": true,
+  "llms": true,
+  "llms_missing": [],
+  "nap_ph": {
+   "+1 (956) 375-1210": 34
+  },
+  "nap_em": {
+   "info@gamebridgedistributor.com": 34
+  },
+  "ext": {
+   "wa.me": 34,
+   "t.me": 34,
+   "m.me": 34,
+   "facebook.com": 34,
+   "gamebridgedistributor.com": 32,
+   "covers.com": 4,
+   "sweepsy.com": 2,
+   "deadspin.com": 3,
+   "ghacks.net": 2,
+   "pokerfuse.com": 1,
+   "law.justia.com": 4,
+   "dfa.arkansas.gov": 1,
+   "ky3.com": 1,
+   "casino.org": 2,
+   "lasvegasadvisor.com": 3,
+   "pokernews.com": 3,
+   "gambling.com": 2,
+   "casinobeats.com": 2,
+   "en.wikipedia.org": 2,
+   "livescore.com": 1,
+   "pokerlistings.com": 2,
+   "fanduel.com": 1,
+   "squawka.com": 1,
+   "adventuregamers.com": 1,
+   "spotlightpa.org": 1,
+   "penncapital-star.com": 1,
+   "inquirer.com": 1,
+   "pennlive.com": 1,
+   "nbcphiladelphia.com": 1,
+   "rg.org": 1,
+   "readwrite.com": 1,
+   "governor.virginia.gov": 1,
+   "irs.gov": 1,
+   "bakerlaw.com": 1,
+   "jdsupra.com": 1,
+   "taxfoundation.org": 1,
+   "kiplinger.com": 1,
+   "next.io": 1,
+   "bonus.com": 1,
+   "strafe.com": 1,
+   "track360.io": 1,
+   "android-developers.googleblog.com": 1,
+   "malwarebytes.com": 1,
+   "support.apple.com": 1,
+   "androidauthority.com": 1,
+   "gbi.georgia.gov": 1,
+   "law.counselstack.com": 1,
+   "assets.noviams.com": 1,
+   "readingroom.law.gsu.edu": 1,
+   "leagle.com": 1,
+   "gamblinginsider.com": 1,
+   "loeb.com": 1,
+   "lgcb.dps.louisiana.gov": 1,
+   "sbcamericas.com": 3,
+   "legiscan.com": 1,
+   "bettorsinsider.com": 1,
+   "legis.la.gov": 1,
+   "gcb.nm.gov": 1,
+   "srca.nm.gov": 1,
+   "sourcenm.com": 1,
+   "wsn.com": 1,
+   "thedailytexan.com": 2,
+   "tcss.legis.texas.gov": 2,
+   "statutes.capitol.texas.gov": 2,
+   "caselaw.findlaw.com": 1,
+   "sos.state.tx.us": 1,
+   "harriscountyso.org": 1,
+   "click2houston.com": 1,
+   "sccgmanagement.com": 1,
+   "guides.sll.texas.gov": 1
+  },
+  "cann": {},
+  "dup_mk": {},
+  "indexed": 25,
+  "notidx": [
+   [
+    "https://gameroom777distributor.com/about/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://gameroom777distributor.com/fish-table-games-online/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://gameroom777distributor.com/gameroom-777-download/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://gameroom777distributor.com/gameroom-777-online/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://gameroom777distributor.com/industries/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://gameroom777distributor.com/privacy/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://gameroom777distributor.com/services/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://gameroom777distributor.com/sitemap/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://gameroom777distributor.com/blog/how-to-play-bingo/",
+    "Discovered - currently not indexed"
+   ]
+  ]
+ },
+ "vegassweep": {
+  "pages": 36,
+  "sm": 36,
+  "sm_missing": [],
+  "sm_bad": [],
+  "sm_stale": [
+   "/",
+   "/become-vegas-sweeps-distributor/",
+   "/play-vegas-sweeps-online/",
+   "/vegas-sweeps-backend-panel/",
+   "/buy-vegas-sweeps-credits/",
+   "/pricing/",
+   "/faq/",
+   "/about/",
+   "/contact/",
+   "/vegas-sweeps-promo-9-percent/",
+   "/vegas-sweeps-credits-and-points/",
+   "/vegas-sweeps-official/",
+   "/vegas-sweeps-api/",
+   "/vegas-sweeps-login/",
+   "/vegas-sweeps-sign-up/",
+   "/blog/",
+   "/blog/sweepstakes-casino-ban-states/",
+   "/blog/how-sweepstakes-games-work/",
+   "/blog/what-are-fish-games/",
+   "/blog/how-to-become-sweepstakes-distributor/",
+   "/blog/install-apk-android-safely/",
+   "/privacy/",
+   "/vegas-sweeps-download/",
+   "/sweepstakes-laws-by-state/",
+   "/tennessee-sweepstakes-laws/",
+   "/north-carolina-sweepstakes-laws/",
+   "/blog/sweepstakes-casino-no-deposit-bonus/",
+   "/kentucky-sweepstakes-laws/",
+   "/alabama-sweepstakes-laws/",
+   "/blog/sweepstakes-casino-id-verification/",
+   "/services/",
+   "/industries/",
+   "/sitemap/"
+  ],
+  "ai": {
+   "GPTBot": true,
+   "OAI-SearchBot": true,
+   "ClaudeBot": true,
+   "PerplexityBot": true,
+   "Google-Extended": true
+  },
+  "sitemap_in_robots": true,
+  "llms": true,
+  "llms_missing": [],
+  "nap_ph": {
+   "+1 (956) 375-1210": 36
+  },
+  "nap_em": {
+   "info@gamebridgedistributor.com": 36
+  },
+  "ext": {
+   "wa.me": 36,
+   "t.me": 36,
+   "facebook.com": 36,
+   "m.me": 36,
+   "agent.lasvegassweeps.com": 36,
+   "m.lasvegassweeps.com": 36,
+   "wsn.com": 3,
+   "recordinglaw.com": 1,
+   "legiscan.com": 1,
+   "thealabamabaptist.org": 1,
+   "casinobeats.com": 4,
+   "truthinadvertising.org": 1,
+   "igamingtoday.com": 1,
+   "alabamasupremecourtopinions.justia.com": 1,
+   "alabamaag.gov": 1,
+   "alreporter.com": 1,
+   "fox10tv.com": 1,
+   "next.io": 5,
+   "sweepsy.com": 6,
+   "casino.org": 3,
+   "android-developers.googleblog.com": 1,
+   "malwarebytes.com": 1,
+   "androidcentral.com": 1,
+   "legalsportsreport.com": 2,
+   "nj.gov": 1,
+   "calmatters.digitaldemocracy.org": 1,
+   "covers.com": 3,
+   "nysenate.gov": 1,
+   "sbcamericas.com": 4,
+   "gamblinginsider.com": 4,
+   "gambling.com": 2,
+   "sportsbookreview.com": 1,
+   "casinoreports.com": 1,
+   "sweepschoice.com": 1,
+   "thelines.com": 1,
+   "deadspin.com": 3,
+   "rotowire.com": 1,
+   "casinos.com": 2,
+   "venable.com": 1,
+   "win.gg": 1,
+   "lines.com": 1,
+   "irs.gov": 1,
+   "bonus.com": 1,
+   "strafe.com": 1,
+   "track360.io": 1,
+   "apps.legislature.ky.gov": 1,
+   "ag.ky.gov": 1,
+   "wvxu.org": 1,
+   "bettingusa.com": 1,
+   "wdrb.com": 1,
+   "spectrumnews1.com": 1,
+   "spectrumlocalnews.com": 1,
+   "www4.ncleg.net": 2,
+   "nccriminallaw.sog.unc.edu": 2,
+   "law.justia.com": 3,
+   "carolinajournal.com": 1,
+   "wect.com": 1,
+   "foxcarolina.com": 1,
+   "ncleg.gov": 1,
+   "yahoo.com": 1,
+   "wrdw.com": 1,
+   "storage.courtlistener.com": 1,
+   "scag.gov": 1,
+   "sccourts.org": 1,
+   "sled.sc.gov": 1,
+   "live5news.com": 1,
+   "cdcgaming.com": 1,
+   "tn.gov": 2,
+   "wsmv.com": 1,
+   "playusa.com": 1,
+   "open.pluralpolicy.com": 1,
+   "virginiamercury.com": 1,
+   "abc.virginia.gov": 1,
+   "axios.com": 1,
+   "augustafreepress.com": 1,
+   "cardinalnews.org": 1,
+   "americangaming.org": 1,
+   "governor.virginia.gov": 1,
+   "wdbj7.com": 1,
+   "dls.virginia.gov": 1,
+   "law.lis.virginia.gov": 1,
+   "valottery.com": 1
+  },
+  "cann": {
+   "buy vegas sweeps credits": [
+    [
+     "/",
+     "11.6",
+     "7"
+    ],
+    [
+     "/vegas-sweeps-credits-and-points/",
+     "14",
+     "7"
+    ],
+    [
+     "/blog/how-to-become-sweepstakes-distributor/",
+     "27",
+     "3"
+    ],
+    [
+     "/vegas-sweeps-promo-9-percent/",
+     "27.3",
+     "3"
+    ],
+    [
+     "/vegas-sweeps-official/",
+     "27.5",
+     "2"
+    ],
+    [
+     "/pricing/",
+     "33",
+     "2"
+    ],
+    [
+     "/faq/",
+     "36",
+     "1"
+    ]
+   ],
+   "vegas x distributor": [
+    [
+     "/become-vegas-sweeps-distributor/",
+     "8",
+     "1"
+    ],
+    [
+     "/blog/how-to-become-sweepstakes-distributor/",
+     "31",
+     "1"
+    ]
+   ]
+  },
+  "dup_mk": {},
+  "indexed": 32,
+  "notidx": [
+   [
+    "https://vegassweepdistributor.com/blog/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://vegassweepdistributor.com/buy-vegas-sweeps-credits/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://vegassweepdistributor.com/sitemap/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://vegassweepdistributor.com/vegas-sweeps-sign-up/",
+    "URL is unknown to Google"
+   ]
+  ]
+ },
+ "cashfrenzy": {
+  "pages": 32,
+  "sm": 32,
+  "sm_missing": [],
+  "sm_bad": [],
+  "sm_stale": [
+   "/",
+   "/buy-cash-frenzy-credits/",
+   "/cash-frenzy-admin-panel/",
+   "/cash-frenzy-backend/",
+   "/cash-frenzy-distributor/",
+   "/cash-frenzy-api-integration/",
+   "/faq/",
+   "/about/",
+   "/contact/",
+   "/cash-frenzy-official-links/",
+   "/pricing/",
+   "/blog/",
+   "/blog/how-to-play-keno/",
+   "/blog/fish-game-distributor/",
+   "/blog/slot-rtp-volatility/",
+   "/blog/tumble-slots/",
+   "/blog/slot-paylines-explained/",
+   "/cash-frenzy-apk-download/",
+   "/privacy/",
+   "/cash-frenzy-login/",
+   "/cash-frenzy-games/",
+   "/sweepstakes-laws-by-state/",
+   "/florida-sweepstakes-laws/",
+   "/indiana-sweepstakes-laws/",
+   "/pennsylvania-sweepstakes-laws/",
+   "/ohio-sweepstakes-laws/",
+   "/illinois-sweepstakes-laws/",
+   "/michigan-sweepstakes-laws/",
+   "/blog/how-to-play-roulette/",
+   "/services/",
+   "/industries/"
+  ],
+  "ai": {
+   "GPTBot": true,
+   "OAI-SearchBot": true,
+   "ClaudeBot": true,
+   "PerplexityBot": true,
+   "Google-Extended": true
+  },
+  "sitemap_in_robots": true,
+  "llms": true,
+  "llms_missing": [],
+  "nap_ph": {
+   "+1 (956) 375-1210": 32
+  },
+  "nap_em": {
+   "info@gamebridgedistributor.com": 32
+  },
+  "ext": {
+   "wa.me": 32,
+   "t.me": 32,
+   "facebook.com": 32,
+   "m.me": 32,
+   "gamebridgedistributor.com": 30,
+   "pokernews.com": 5,
+   "en.wikipedia.org": 1,
+   "casino.org": 2,
+   "gambling.com": 2,
+   "casinos.com": 2,
+   "vegasslotsonline.com": 2,
+   "slotcatalog.com": 1,
+   "racingpost.com": 1,
+   "sarasotamagazine.com": 1,
+   "cashfrenzy777.com": 10,
+   "malwarebytes.com": 1,
+   "androidcentral.com": 1,
+   "apps.apple.com": 1,
+   "support.apple.com": 1,
+   "news4jax.com": 2,
+   "sbcamericas.com": 5,
+   "flsenate.gov": 1,
+   "wuft.org": 1,
+   "mysuncoast.com": 1,
+   "deadspin.com": 2,
+   "illinois.gov": 1,
+   "gamblinginsider.com": 2,
+   "ilga.gov": 1,
+   "casinobeats.com": 2,
+   "leagle.com": 1,
+   "gamingamerica.com": 1,
+   "legalsportsreport.com": 1,
+   "wbez.org": 1,
+   "capitolnewsillinois.com": 1,
+   "covers.com": 5,
+   "natlawreview.com": 2,
+   "secure.in.gov": 1,
+   "michigan.gov": 1,
+   "playusa.com": 1,
+   "next.io": 1,
+   "lines.com": 1,
+   "morningjournalnews.com": 1,
+   "legislature.ohio.gov": 1,
+   "ohioattorneygeneral.gov": 1,
+   "codes.ohio.gov": 1,
+   "daytondailynews.com": 1,
+   "cleveland19.com": 1,
+   "orrick.com": 1,
+   "cdcgaming.com": 1,
+   "sweepsy.com": 1,
+   "inquirer.com": 1,
+   "penncapital-star.com": 1,
+   "yogonet.com": 1,
+   "attorneygeneral.gov": 1,
+   "northeasttimes.com": 1,
+   "spotlightpa.org": 1,
+   "axios.com": 1,
+   "pa.gov": 1,
+   "m.washingtontimes.com": 1
+  },
+  "cann": {},
+  "dup_mk": {},
+  "indexed": 8,
+  "notidx": [
+   [
+    "https://cashfrenzy777distributor.com/about/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/cash-frenzy-apk-download/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/cash-frenzy-games/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/cash-frenzy-official-links/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/contact/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/faq/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/florida-sweepstakes-laws/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/illinois-sweepstakes-laws/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/indiana-sweepstakes-laws/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/industries/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/michigan-sweepstakes-laws/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/ohio-sweepstakes-laws/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/pennsylvania-sweepstakes-laws/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/pricing/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/privacy/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/services/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/sitemap/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/sweepstakes-laws-by-state/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/blog/fish-game-distributor/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/blog/how-to-play-keno/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/blog/how-to-play-roulette/",
+    "URL is unknown to Google"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/blog/slot-paylines-explained/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/blog/slot-rtp-volatility/",
+    "Discovered - currently not indexed"
+   ],
+   [
+    "https://cashfrenzy777distributor.com/blog/tumble-slots/",
+    "Discovered - currently not indexed"
+   ]
+  ]
+ },
+ "crowncodex": {
+  "pages": 32,
+  "sm": 32,
+  "sm_missing": [],
+  "sm_bad": [],
+  "sm_stale": [
+   "/",
+   "/crown-codex-admin-panel/",
+   "/crown-codex-backend/",
+   "/crown-codex-distributor/",
+   "/crown-codex-api-integration/",
+   "/faq/",
+   "/about/",
+   "/contact/",
+   "/crown-codex-official-links/",
+   "/crown-codex-games/",
+   "/acebook-to-crown-codex/",
+   "/blog/",
+   "/blog/how-crash-games-work/",
+   "/blog/hold-and-spin-slots/",
+   "/blog/progressive-jackpots/",
+   "/blog/slot-bonus-features/",
+   "/blog/add-website-to-home-screen/",
+   "/privacy/",
+   "/crown-codex-login/",
+   "/sweepstakes-laws-by-state/",
+   "/california-sweepstakes-laws/",
+   "/new-york-sweepstakes-laws/",
+   "/blog/what-is-a-sweepstakes-casino/",
+   "/new-jersey-sweepstakes-laws/",
+   "/missouri-sweepstakes-laws/",
+   "/arizona-sweepstakes-laws/",
+   "/crown-codex-agent/",
+   "/colorado-sweepstakes-laws/",
+   "/services/",
+   "/industries/"
+  ],
+  "ai": {
+   "GPTBot": true,
+   "OAI-SearchBot": true,
+   "ClaudeBot": true,
+   "PerplexityBot": true,
+   "Google-Extended": true
+  },
+  "sitemap_in_robots": true,
+  "llms": true,
+  "llms_missing": [],
+  "nap_ph": {
+   "+1 (956) 375-1210": 32
+  },
+  "nap_em": {
+   "info@gamebridgedistributor.com": 32
+  },
+  "ext": {
+   "wa.me": 32,
+   "t.me": 32,
+   "facebook.com": 32,
+   "m.me": 32,
+   "gamebridgedistributor.com": 30,
+   "crowncodex.mobi": 11,
+   "gaming.az.gov": 1,
+   "gamblingatlas.org": 1,
+   "covers.com": 5,
+   "deadspin.com": 1,
+   "sbcamericas.com": 6,
+   "casino.org": 3,
+   "support.apple.com": 1,
+   "macrumors.com": 1,
+   "ios.gadgethacks.com": 1,
+   "developer.chrome.com": 1,
+   "androidauthority.com": 1,
+   "pokernews.com": 3,
+   "vegasslotsonline.com": 2,
+   "philippdubach.com": 1,
+   "effortlessmath.com": 1,
+   "crustlab.com": 1,
+   "en.wikipedia.org": 1,
+   "gambling.com": 2,
+   "cdcgaming.com": 1,
+   "casinos.com": 1,
+   "kpmg.com": 1,
+   "thompsoncoburn.com": 1,
+   "venable.com": 1,
+   "mgaleg.maryland.gov": 1,
+   "legalsportsreport.com": 2,
+   "nj.gov": 1,
+   "casinobeats.com": 3,
+   "zadkp.crowncodex.mobi": 8,
+   "calmatters.digitaldemocracy.org": 2,
+   "california.public.law": 2,
+   "sweepsy.com": 1,
+   "law.justia.com": 1,
+   "oag.ca.gov": 1,
+   "sandiego.gov": 1,
+   "leg.colorado.gov": 1,
+   "colorado.public.law": 1,
+   "rg.org": 1,
+   "krdo.com": 1,
+   "completecolorado.com": 1,
+   "molawyersmedia.com": 1,
+   "missouriindependent.com": 1,
+   "ago.mo.gov": 1,
+   "ky3.com": 1,
+   "pub.njleg.gov": 1,
+   "sccgmanagement.com": 1,
+   "nysenate.gov": 2,
+   "ag.ny.gov": 2,
+   "longisland.news12.com": 1
+  },
+  "cann": {
+   "crown codex distributor": [
+    [
+     "/blog/crown-codex-agent-and-distributor-written-rates/",
+     "7",
+     "1"
+    ],
+    [
+     "/",
+     "10.1",
+     "73"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "20.9",
+     "61"
+    ],
+    [
+     "/faq/",
+     "22.8",
+     "4"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "31.8",
+     "53"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "32",
+     "39"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "34.3",
+     "53"
+    ],
+    [
+     "/crown-codex-backend/",
+     "36.2",
+     "33"
+    ],
+    [
+     "/blog/",
+     "36.7",
+     "43"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "39.6",
+     "16"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "40",
+     "22"
+    ]
+   ],
+   "crown codex api": [
+    [
+     "/crown-codex-login/",
+     "6",
+     "1"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "21.5",
+     "60"
+    ],
+    [
+     "/",
+     "22.7",
+     "68"
+    ],
+    [
+     "/crown-codex-backend/",
+     "37.4",
+     "54"
+    ],
+    [
+     "/blog/",
+     "42.0",
+     "52"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "42.8",
+     "49"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "44.4",
+     "37"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "44.9",
+     "52"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-written-rates/",
+     "45.5",
+     "2"
+    ],
+    [
+     "/faq/",
+     "50.2",
+     "4"
+    ],
+    [
+     "/privacy/",
+     "53",
+     "1"
+    ]
+   ],
+   "crowncodex backend": [
+    [
+     "/blog/crown-codex-agent-and-distributor-written-rates/",
+     "8",
+     "1"
+    ],
+    [
+     "/crown-codex-backend/",
+     "8.9",
+     "84"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-morning-float/",
+     "9",
+     "1"
+    ],
+    [
+     "/",
+     "11.7",
+     "86"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "23.1",
+     "53"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "23.3",
+     "39"
+    ],
+    [
+     "/crown-codex-games/",
+     "25.5",
+     "2"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "31.6",
+     "46"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "32.6",
+     "46"
+    ],
+    [
+     "/blog/",
+     "33.7",
+     "33"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "37.7",
+     "10"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "38.6",
+     "9"
+    ]
+   ],
+   "codex crown": [
+    [
+     "/",
+     "7",
+     "1"
+    ],
+    [
+     "/crown-codex-backend/",
+     "11",
+     "1"
+    ]
+   ],
+   "crown codex admin panel": [
+    [
+     "/",
+     "10.4",
+     "115"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "21.3",
+     "74"
+    ],
+    [
+     "/crown-codex-backend/",
+     "45.4",
+     "58"
+    ],
+    [
+     "/crown-codex-login/",
+     "58",
+     "13"
+    ],
+    [
+     "/faq/",
+     "60.3",
+     "11"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "67.0",
+     "44"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "71.6",
+     "43"
+    ],
+    [
+     "/blog/",
+     "77.6",
+     "34"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "78.5",
+     "15"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "85.9",
+     "8"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-shift-notes/",
+     "98",
+     "2"
+    ],
+    [
+     "/crown-codex-agent/",
+     "98",
+     "1"
+    ]
+   ],
+   "crown codex agent": [
+    [
+     "/blog/crown-codex-agent-and-distributor-written-rates/",
+     "3",
+     "6"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-receipt-folder/",
+     "5",
+     "4"
+    ],
+    [
+     "/",
+     "23.3",
+     "103"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "42.9",
+     "84"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "47",
+     "1"
+    ],
+    [
+     "/faq/",
+     "52.5",
+     "2"
+    ],
+    [
+     "/crown-codex-backend/",
+     "60.6",
+     "64"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "64.6",
+     "51"
+    ],
+    [
+     "/blog/",
+     "64.7",
+     "28"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "68.0",
+     "53"
+    ],
+    [
+     "/crown-codex-agent/",
+     "70.5",
+     "2"
+    ],
+    [
+     "/crown-codex-login/",
+     "73.7",
+     "18"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "79.2",
+     "42"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "79.6",
+     "20"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-shift-notes/",
+     "89.5",
+     "11"
+    ]
+   ],
+   "crown codex agent and distributor": [
+    [
+     "/crown-codex-distributor/",
+     "13.1",
+     "94"
+    ],
+    [
+     "/",
+     "14.5",
+     "84"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-no-off-chat-loads/",
+     "19",
+     "1"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "36.6",
+     "47"
+    ],
+    [
+     "/faq/",
+     "39.3",
+     "3"
+    ],
+    [
+     "/blog/",
+     "39.7",
+     "60"
+    ],
+    [
+     "/crown-codex-backend/",
+     "40.7",
+     "54"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "42.7",
+     "51"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "44.7",
+     "53"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "46.9",
+     "33"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "47.9",
+     "39"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-shift-notes/",
+     "57.3",
+     "7"
+    ],
+    [
+     "/privacy/",
+     "83.4",
+     "5"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-redeem-queue/",
+     "85",
+     "1"
+    ],
+    [
+     "/crown-codex-login/",
+     "86.5",
+     "2"
+    ]
+   ],
+   "crown codex backend": [
+    [
+     "/",
+     "9.8",
+     "98"
+    ],
+    [
+     "/crown-codex-backend/",
+     "11.5",
+     "87"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "32",
+     "39"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "33.5",
+     "30"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "34.1",
+     "47"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "34.1",
+     "43"
+    ],
+    [
+     "/blog/",
+     "35.6",
+     "47"
+    ],
+    [
+     "/faq/",
+     "38.3",
+     "7"
+    ],
+    [
+     "/crown-codex-login/",
+     "52.7",
+     "3"
+    ],
+    [
+     "/privacy/",
+     "78.5",
+     "2"
+    ]
+   ],
+   "crown codex backend login": [
+    [
+     "/crown-codex-login/",
+     "5.6",
+     "18"
+    ],
+    [
+     "/",
+     "6.7",
+     "136"
+    ],
+    [
+     "/crown-codex-backend/",
+     "10.5",
+     "98"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "39.2",
+     "30"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "43",
+     "3"
+    ],
+    [
+     "/blog/",
+     "44.7",
+     "3"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "58.3",
+     "14"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "66",
+     "12"
+    ]
+   ],
+   "crown codex buy credits": [
+    [
+     "/",
+     "22.9",
+     "81"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "23.7",
+     "78"
+    ],
+    [
+     "/blog/",
+     "38",
+     "9"
+    ],
+    [
+     "/faq/",
+     "42.7",
+     "3"
+    ],
+    [
+     "/crown-codex-backend/",
+     "44.4",
+     "55"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "47",
+     "44"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "49.7",
+     "6"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "51.6",
+     "16"
+    ],
+    [
+     "/blog/buy-crown-codex-credits-confirm-twice/",
+     "53",
+     "2"
+    ]
+   ],
+   "crown codex casino": [
+    [
+     "/",
+     "10.5",
+     "4"
+    ],
+    [
+     "/blog/",
+     "45",
+     "1"
+    ],
+    [
+     "/crown-codex-backend/",
+     "67",
+     "1"
+    ]
+   ],
+   "crown codex credits": [
+    [
+     "/",
+     "25.1",
+     "108"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "26.4",
+     "94"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-morning-float/",
+     "36",
+     "6"
+    ],
+    [
+     "/faq/",
+     "39.7",
+     "11"
+    ],
+    [
+     "/crown-codex-backend/",
+     "46.5",
+     "64"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "54.6",
+     "42"
+    ],
+    [
+     "/blog/",
+     "59.4",
+     "51"
+    ],
+    [
+     "/blog/buy-crown-codex-credits-confirm-twice/",
+     "64",
+     "1"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "64.5",
+     "8"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "66.6",
+     "28"
+    ]
+   ],
+   "crown codex mobi": [
+    [
+     "/crown-codex-admin-panel/",
+     "5",
+     "1"
+    ],
+    [
+     "/",
+     "7.4",
+     "139"
+    ]
+   ],
+   "crown codex promo": [
+    [
+     "/buy-crown-codex-credits/",
+     "45.0",
+     "35"
+    ],
+    [
+     "/",
+     "45.6",
+     "9"
+    ],
+    [
+     "/blog/",
+     "55.1",
+     "18"
+    ],
+    [
+     "/crown-codex-backend/",
+     "78.2",
+     "4"
+    ]
+   ],
+   "crowncodex admin panel": [
+    [
+     "/",
+     "11.7",
+     "74"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "17.7",
+     "53"
+    ],
+    [
+     "/crown-codex-backend/",
+     "26.2",
+     "50"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "32.8",
+     "34"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "36.7",
+     "37"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "38.7",
+     "32"
+    ],
+    [
+     "/blog/",
+     "40.9",
+     "33"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "50.1",
+     "8"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "71",
+     "2"
+    ]
+   ],
+   "crowncodex agent": [
+    [
+     "/",
+     "9.6",
+     "54"
+    ],
+    [
+     "/crown-codex-backend/",
+     "19.5",
+     "38"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "21.8",
+     "37"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "25.3",
+     "38"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "26.6",
+     "30"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "30.1",
+     "41"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "32.6",
+     "37"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "33.9",
+     "32"
+    ],
+    [
+     "/blog/",
+     "35.7",
+     "38"
+    ]
+   ],
+   "crowncodex agent and distributor": [
+    [
+     "/",
+     "10.1",
+     "95"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "14.0",
+     "78"
+    ],
+    [
+     "/crown-codex-backend/",
+     "30.5",
+     "56"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "35.7",
+     "47"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "36.2",
+     "48"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "38.7",
+     "36"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "39.6",
+     "27"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "46.2",
+     "40"
+    ],
+    [
+     "/blog/",
+     "47.8",
+     "34"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-shift-notes/",
+     "69.7",
+     "3"
+    ],
+    [
+     "/privacy/",
+     "77.9",
+     "7"
+    ],
+    [
+     "/crown-codex-agent/",
+     "80",
+     "2"
+    ]
+   ],
+   "crowncodex api": [
+    [
+     "/",
+     "18.9",
+     "65"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "19.1",
+     "50"
+    ],
+    [
+     "/services/",
+     "25",
+     "1"
+    ],
+    [
+     "/industries/",
+     "26",
+     "1"
+    ],
+    [
+     "/crown-codex-backend/",
+     "30.8",
+     "47"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "33.4",
+     "47"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "34.7",
+     "45"
+    ],
+    [
+     "/blog/",
+     "35.0",
+     "46"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "40.5",
+     "33"
+    ],
+    [
+     "/crown-codex-login/",
+     "42",
+     "2"
+    ],
+    [
+     "/privacy/",
+     "53.5",
+     "2"
+    ],
+    [
+     "/faq/",
+     "91",
+     "2"
+    ]
+   ],
+   "crowncodex backend login": [
+    [
+     "/",
+     "3.3",
+     "44"
+    ],
+    [
+     "/crown-codex-backend/",
+     "11.0",
+     "42"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "19.8",
+     "33"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "31.5",
+     "25"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-morning-float/",
+     "33",
+     "1"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "39.7",
+     "18"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "40.4",
+     "22"
+    ],
+    [
+     "/blog/crown-codex-agent-and-distributor-written-rates/",
+     "42",
+     "1"
+    ],
+    [
+     "/blog/",
+     "42.2",
+     "23"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "45.3",
+     "21"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "45.7",
+     "15"
+    ],
+    [
+     "/faq/",
+     "71",
+     "3"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-shift-notes/",
+     "87.5",
+     "2"
+    ]
+   ],
+   "crowncodex buy credits": [
+    [
+     "/",
+     "6.1",
+     "38"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "8.0",
+     "40"
+    ],
+    [
+     "/crown-codex-backend/",
+     "15.5",
+     "25"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "17.1",
+     "9"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "21.2",
+     "35"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "21.3",
+     "19"
+    ],
+    [
+     "/blog/",
+     "25.8",
+     "33"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "29",
+     "1"
+    ]
+   ],
+   "crowncodex credits": [
+    [
+     "/",
+     "7.8",
+     "38"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "11.9",
+     "38"
+    ],
+    [
+     "/crown-codex-backend/",
+     "13.9",
+     "16"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "18.4",
+     "16"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "22.4",
+     "28"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "22.6",
+     "17"
+    ],
+    [
+     "/blog/",
+     "27.4",
+     "25"
+    ]
+   ],
+   "crowncodex distributor": [
+    [
+     "/faq/",
+     "5",
+     "2"
+    ],
+    [
+     "/",
+     "9.7",
+     "81"
+    ],
+    [
+     "/crown-codex-distributor/",
+     "16.3",
+     "68"
+    ],
+    [
+     "/crown-codex-admin-panel/",
+     "24.2",
+     "56"
+    ],
+    [
+     "/crown-codex-backend/",
+     "24.9",
+     "50"
+    ],
+    [
+     "/crown-codex-api-integration/",
+     "25.2",
+     "40"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "26.4",
+     "50"
+    ],
+    [
+     "/blog/",
+     "28.6",
+     "42"
+    ],
+    [
+     "/blog/crown-codex-distributor-empty-seat-before-agents/",
+     "42.1",
+     "10"
+    ],
+    [
+     "/blog/crown-codex-distributor-agent-first-load-test/",
+     "43",
+     "12"
+    ]
+   ],
+   "crowncodex promo": [
+    [
+     "/",
+     "42.6",
+     "27"
+    ],
+    [
+     "/buy-crown-codex-credits/",
+     "53.9",
+     "35"
+    ],
+    [
+     "/crown-codex-backend/",
+     "54.6",
+     "7"
+    ],
+    [
+     "/blog/",
+     "56",
+     "22"
+    ]
+   ]
+  },
+  "dup_mk": {},
+  "indexed": 32,
+  "notidx": []
+ }
+}
