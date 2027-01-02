@@ -449,3 +449,13 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 
 ## 2027-01-02 (2): priority-3 internal links
 - 11 links: neighbouring state guides linked to each other (Oklahoma to New Mexico, Louisiana to Georgia, Indiana to Illinois, Ohio to Michigan, North Carolina to South Carolina, California to Arizona, Arizona to Colorado), the Game Room law hub to the winnings-taxes post, keno to roulette, the Vegas sign-up page to the ID-check post, and the Vegas backend page to the login page.
+
+## 2027-01-02 (3): owner brief Day 0 and approved decisions
+- Owner brief saved as seo-ops/PROMPT.md; Day 0 audit, plans, keyword maps and change logs per site in seo-ops/<site>/. Approved owner decisions recorded in each plan.md.
+- All 4 sites: /privacy/ set to noindex, follow and removed from sitemap.xml; sitemap lastmod now matches each page's last real edit.
+- Vegas Sweeps: heading font no longer blocks rendering (all 36 pages); /become-vegas-sweeps-distributor/ new title and meta; promo, pricing and the distributor post link to /buy-vegas-sweeps-credits/ with the anchor "buy Vegas Sweeps credits".
+- Cash Frenzy: main menu shows "Game guides" and "State laws" on all 32 pages; dashes removed on the apk download page and the FAQ.
+- Crown Codex: /crown-codex-api-integration/ gets the keyword up front, a manual vs API table and Service schema; /services/, /industries/ and /crown-codex-official-links/ link to it.
+- Game Room: dash removed on /buy-game-room-credits/.
+- Footer toggle icon on every page uses a minus sign instead of an en dash.
+- Deployed at ef69124 on all 4 services (SUCCESS). IndexNow sent for the changed URLs (200 on all 4 hosts); sitemaps resubmitted in Search Console (204). No Indexing API (owner rule).

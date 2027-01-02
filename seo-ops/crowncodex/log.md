@@ -3,7 +3,7 @@
 One line per change: date | URL | type of change | main keyword | position before | commit hash.
 Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7 days of its last page-specific SEO edit. Sitewide template commits (30+ files, e.g. a menu button or footer link on every page) are logged but do not start a lock.
 
-## 7-day locks in force on 2 January 2027
+## 7-day locks in force (updated 2 January 2027, after today's edits)
 
 | URL | Free to edit again on |
 |---|---|
@@ -23,12 +23,22 @@ Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7
 | https://crowncodexofficialdistributor.com/faq/ | 2027-01-08 |
 | https://crowncodexofficialdistributor.com/arizona-sweepstakes-laws/ | 2027-01-09 |
 | https://crowncodexofficialdistributor.com/california-sweepstakes-laws/ | 2027-01-09 |
+| https://crowncodexofficialdistributor.com/crown-codex-api-integration/ | 2027-01-09 |
+| https://crowncodexofficialdistributor.com/services/ | 2027-01-09 |
+| https://crowncodexofficialdistributor.com/industries/ | 2027-01-09 |
+| https://crowncodexofficialdistributor.com/crown-codex-official-links/ | 2027-01-09 |
 
-Free to edit on 2 January 2027 (16): https://crowncodexofficialdistributor.com/about/, https://crowncodexofficialdistributor.com/acebook-to-crown-codex/, https://crowncodexofficialdistributor.com/blog/add-website-to-home-screen/, https://crowncodexofficialdistributor.com/blog/hold-and-spin-slots/, https://crowncodexofficialdistributor.com/blog/how-crash-games-work/, https://crowncodexofficialdistributor.com/blog/progressive-jackpots/, https://crowncodexofficialdistributor.com/blog/what-is-a-sweepstakes-casino/, https://crowncodexofficialdistributor.com/contact/, https://crowncodexofficialdistributor.com/crown-codex-api-integration/, https://crowncodexofficialdistributor.com/crown-codex-games/, https://crowncodexofficialdistributor.com/crown-codex-official-links/, https://crowncodexofficialdistributor.com/industries/, https://crowncodexofficialdistributor.com/new-york-sweepstakes-laws/, https://crowncodexofficialdistributor.com/privacy/, https://crowncodexofficialdistributor.com/services/, https://crowncodexofficialdistributor.com/sitemap/
+Free to edit on 2 January 2027 (12): https://crowncodexofficialdistributor.com/about/, https://crowncodexofficialdistributor.com/acebook-to-crown-codex/, https://crowncodexofficialdistributor.com/blog/add-website-to-home-screen/, https://crowncodexofficialdistributor.com/blog/hold-and-spin-slots/, https://crowncodexofficialdistributor.com/blog/how-crash-games-work/, https://crowncodexofficialdistributor.com/blog/progressive-jackpots/, https://crowncodexofficialdistributor.com/blog/what-is-a-sweepstakes-casino/, https://crowncodexofficialdistributor.com/contact/, https://crowncodexofficialdistributor.com/crown-codex-games/, https://crowncodexofficialdistributor.com/new-york-sweepstakes-laws/, https://crowncodexofficialdistributor.com/privacy/, https://crowncodexofficialdistributor.com/sitemap/
 
 ## Log
 
 Lines before the brief of 2 January 2027 are seeded from git history (20 Dec 2026 onward); "position before" was not logged then.
+
+2027-01-02 | https://crowncodexofficialdistributor.com/privacy/ | [sitewide template] noindex,follow and removed from sitemap (owner decision 5) | privacy | 53.5 (crowncodex api, 2 imp) | 20f5c72
+2027-01-02 | https://crowncodexofficialdistributor.com/crown-codex-api-integration/ | content: keyword in first sentence, manual vs API table, Service schema, updated date, dash removed | crown codex api | 21.5 (60 imp, 28d) | 55e7aa6
+2027-01-02 | https://crowncodexofficialdistributor.com/services/ | links: anchor "Crown Codex API guide" to /crown-codex-api-integration/ | crown codex services | no data | 6bb4f8e
+2027-01-02 | https://crowncodexofficialdistributor.com/industries/ | links: new "site owners" card linking /crown-codex-api-integration/ | who we work with | no data | 6bb4f8e
+2027-01-02 | https://crowncodexofficialdistributor.com/crown-codex-official-links/ | links: sentence linking /crown-codex-api-integration/ | crown codex official link | no data | 6bb4f8e
 
 date | URL | type of change | main keyword | position before | commit
 ---|---|---|---|---|---

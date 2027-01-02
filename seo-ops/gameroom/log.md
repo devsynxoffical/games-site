@@ -3,7 +3,7 @@
 One line per change: date | URL | type of change | main keyword | position before | commit hash.
 Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7 days of its last page-specific SEO edit. Sitewide template commits (30+ files, e.g. a menu button or footer link on every page) are logged but do not start a lock.
 
-## 7-day locks in force on 2 January 2027
+## 7-day locks in force (updated 2 January 2027, after today's edits)
 
 | URL | Free to edit again on |
 |---|---|
@@ -31,12 +31,16 @@ Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7
 | https://gameroom777distributor.com/louisiana-sweepstakes-laws/ | 2027-01-09 |
 | https://gameroom777distributor.com/oklahoma-sweepstakes-laws/ | 2027-01-09 |
 | https://gameroom777distributor.com/sweepstakes-laws-by-state/ | 2027-01-09 |
+| https://gameroom777distributor.com/buy-game-room-credits/ | 2027-01-09 |
 
-Free to edit on 2 January 2027 (10): https://gameroom777distributor.com/about/, https://gameroom777distributor.com/buy-game-room-credits/, https://gameroom777distributor.com/contact/, https://gameroom777distributor.com/game-room-admin-panel/, https://gameroom777distributor.com/gameroom-777-login/, https://gameroom777distributor.com/industries/, https://gameroom777distributor.com/pricing/, https://gameroom777distributor.com/privacy/, https://gameroom777distributor.com/services/, https://gameroom777distributor.com/sitemap/
+Free to edit on 2 January 2027 (9): https://gameroom777distributor.com/about/, https://gameroom777distributor.com/contact/, https://gameroom777distributor.com/game-room-admin-panel/, https://gameroom777distributor.com/gameroom-777-login/, https://gameroom777distributor.com/industries/, https://gameroom777distributor.com/pricing/, https://gameroom777distributor.com/privacy/, https://gameroom777distributor.com/services/, https://gameroom777distributor.com/sitemap/
 
 ## Log
 
 Lines before the brief of 2 January 2027 are seeded from git history (20 Dec 2026 onward); "position before" was not logged then.
+
+2027-01-02 | https://gameroom777distributor.com/privacy/ | [sitewide template] noindex,follow and removed from sitemap (owner decision 5) | privacy | not ranking | 20f5c72
+2027-01-02 | https://gameroom777distributor.com/buy-game-room-credits/ | copy: dash removed from the intro | buy game room credits | 4.3 (3 imp, 90d) | a30164c
 
 date | URL | type of change | main keyword | position before | commit
 ---|---|---|---|---|---

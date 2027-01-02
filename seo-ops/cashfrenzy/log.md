@@ -3,7 +3,7 @@
 One line per change: date | URL | type of change | main keyword | position before | commit hash.
 Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7 days of its last page-specific SEO edit. Sitewide template commits (30+ files, e.g. a menu button or footer link on every page) are logged but do not start a lock.
 
-## 7-day locks in force on 2 January 2027
+## 7-day locks in force (updated 2 January 2027, after today's edits)
 
 | URL | Free to edit again on |
 |---|---|
@@ -27,12 +27,19 @@ Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7
 | https://cashfrenzy777distributor.com/blog/how-to-play-keno/ | 2027-01-09 |
 | https://cashfrenzy777distributor.com/indiana-sweepstakes-laws/ | 2027-01-09 |
 | https://cashfrenzy777distributor.com/ohio-sweepstakes-laws/ | 2027-01-09 |
+| https://cashfrenzy777distributor.com/cash-frenzy-apk-download/ | 2027-01-09 |
+| https://cashfrenzy777distributor.com/faq/ | 2027-01-09 |
 
-Free to edit on 2 January 2027 (12): https://cashfrenzy777distributor.com/about/, https://cashfrenzy777distributor.com/blog/fish-game-distributor/, https://cashfrenzy777distributor.com/cash-frenzy-apk-download/, https://cashfrenzy777distributor.com/cash-frenzy-games/, https://cashfrenzy777distributor.com/contact/, https://cashfrenzy777distributor.com/faq/, https://cashfrenzy777distributor.com/florida-sweepstakes-laws/, https://cashfrenzy777distributor.com/industries/, https://cashfrenzy777distributor.com/pricing/, https://cashfrenzy777distributor.com/privacy/, https://cashfrenzy777distributor.com/services/, https://cashfrenzy777distributor.com/sitemap/
+Free to edit on 2 January 2027 (10): https://cashfrenzy777distributor.com/about/, https://cashfrenzy777distributor.com/blog/fish-game-distributor/, https://cashfrenzy777distributor.com/cash-frenzy-games/, https://cashfrenzy777distributor.com/contact/, https://cashfrenzy777distributor.com/florida-sweepstakes-laws/, https://cashfrenzy777distributor.com/industries/, https://cashfrenzy777distributor.com/pricing/, https://cashfrenzy777distributor.com/privacy/, https://cashfrenzy777distributor.com/services/, https://cashfrenzy777distributor.com/sitemap/
 
 ## Log
 
 Lines before the brief of 2 January 2027 are seeded from git history (20 Dec 2026 onward); "position before" was not logged then.
+
+2027-01-02 | https://cashfrenzy777distributor.com/privacy/ | [sitewide template] noindex,follow and removed from sitemap (owner decision 5) | privacy | not ranking | 20f5c72
+2027-01-02 | https://cashfrenzy777distributor.com/ | [sitewide template] menu: State laws and Game guides added, Game Specs and Gallery jump links removed, on all 32 pages (owner decision 7) | cash frenzy distributor | see pages.csv | 6693844
+2027-01-02 | https://cashfrenzy777distributor.com/cash-frenzy-apk-download/ | copy: 5 dashes removed (text and FAQ schema) | cash frenzy apk download | no data | a30164c
+2027-01-02 | https://cashfrenzy777distributor.com/faq/ | copy: dash removed (text and FAQ schema) | cash frenzy faq | no data | a30164c
 
 date | URL | type of change | main keyword | position before | commit
 ---|---|---|---|---|---

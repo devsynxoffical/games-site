@@ -3,7 +3,7 @@
 One line per change: date | URL | type of change | main keyword | position before | commit hash.
 Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7 days of its last page-specific SEO edit. Sitewide template commits (30+ files, e.g. a menu button or footer link on every page) are logged but do not start a lock.
 
-## 7-day locks in force on 2 January 2027
+## 7-day locks in force (updated 2 January 2027, after today's edits)
 
 | URL | Free to edit again on |
 |---|---|
@@ -29,12 +29,23 @@ Check this file before every edit. 7-day rule: no new SEO edit to a URL within 7
 | https://vegassweepdistributor.com/vegas-sweeps-backend-panel/ | 2027-01-09 |
 | https://vegassweepdistributor.com/vegas-sweeps-sign-up/ | 2027-01-09 |
 | https://vegassweepdistributor.com/virginia-sweepstakes-laws/ | 2027-01-09 |
+| https://vegassweepdistributor.com/become-vegas-sweeps-distributor/ | 2027-01-09 |
+| https://vegassweepdistributor.com/vegas-sweeps-promo-9-percent/ | 2027-01-09 |
+| https://vegassweepdistributor.com/pricing/ | 2027-01-09 |
+| https://vegassweepdistributor.com/blog/how-to-become-sweepstakes-distributor/ | 2027-01-09 |
 
-Free to edit on 2 January 2027 (14): https://vegassweepdistributor.com/about/, https://vegassweepdistributor.com/become-vegas-sweeps-distributor/, https://vegassweepdistributor.com/blog/how-sweepstakes-games-work/, https://vegassweepdistributor.com/blog/how-to-become-sweepstakes-distributor/, https://vegassweepdistributor.com/blog/install-apk-android-safely/, https://vegassweepdistributor.com/blog/what-are-fish-games/, https://vegassweepdistributor.com/buy-vegas-sweeps-credits/, https://vegassweepdistributor.com/contact/, https://vegassweepdistributor.com/industries/, https://vegassweepdistributor.com/pricing/, https://vegassweepdistributor.com/privacy/, https://vegassweepdistributor.com/services/, https://vegassweepdistributor.com/vegas-sweeps-download/, https://vegassweepdistributor.com/vegas-sweeps-promo-9-percent/
+Free to edit on 2 January 2027 (10): https://vegassweepdistributor.com/about/, https://vegassweepdistributor.com/blog/how-sweepstakes-games-work/, https://vegassweepdistributor.com/blog/install-apk-android-safely/, https://vegassweepdistributor.com/blog/what-are-fish-games/, https://vegassweepdistributor.com/buy-vegas-sweeps-credits/, https://vegassweepdistributor.com/contact/, https://vegassweepdistributor.com/industries/, https://vegassweepdistributor.com/privacy/, https://vegassweepdistributor.com/services/, https://vegassweepdistributor.com/vegas-sweeps-download/
 
 ## Log
 
 Lines before the brief of 2 January 2027 are seeded from git history (20 Dec 2026 onward); "position before" was not logged then.
+
+2027-01-02 | https://vegassweepdistributor.com/privacy/ | [sitewide template] noindex,follow and removed from sitemap (owner decision 5) | privacy | not ranking | 20f5c72
+2027-01-02 | https://vegassweepdistributor.com/ | [sitewide template] Teko font preloaded, no render-blocking CSS on all 36 pages (LCP 2.6 s to 1.6 s) | vegas sweeps distributor | see pages.csv | df48168
+2027-01-02 | https://vegassweepdistributor.com/become-vegas-sweeps-distributor/ | title and meta rewrite. Old: "Vegas Sweeps Distributor | Become an Agent or Distributor". New: "Become a Vegas Sweeps Distributor in 4 Steps, Free Demo" | become a vegas sweeps distributor | no data (vegas x distributor 8, 1 imp) | af58fb0
+2027-01-02 | https://vegassweepdistributor.com/vegas-sweeps-promo-9-percent/ | links: anchor "buy Vegas Sweeps credits" to /buy-vegas-sweeps-credits/ (owner decision 3) | vegas sweeps promo | 27.3 for buy vegas sweeps credits (3 imp) | 7c507d9
+2027-01-02 | https://vegassweepdistributor.com/pricing/ | links: anchor "buy Vegas Sweeps credits" to /buy-vegas-sweeps-credits/ | vegas sweeps credits price | 33 for buy vegas sweeps credits | 7c507d9
+2027-01-02 | https://vegassweepdistributor.com/blog/how-to-become-sweepstakes-distributor/ | links: anchor "buy Vegas Sweeps credits" to /buy-vegas-sweeps-credits/ | how to become a sweepstakes distributor | no data | 7c507d9
 
 date | URL | type of change | main keyword | position before | commit
 ---|---|---|---|---|---
