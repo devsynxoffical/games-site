@@ -446,3 +446,6 @@ Search Console (25 Nov – 22 Dec, query × page) showed Google switching betwee
 
 ## 2027-01-02: Vegas Virginia refresh
 - /virginia-sweepstakes-laws/ retitled "Virginia Gambling Laws: Skill Games, Slots and Sweepstakes" (it ranks 3-7 for "virginia gambling laws"). New cited section and FAQ "Are slot machines legal in Virginia?" (only in licensed casinos regulated by the Virginia Lottery Board), 3 new sources, updated date, site map page and sitemap lastmod.
+
+## 2027-01-02 (2): priority-3 internal links
+- 11 links: neighbouring state guides linked to each other (Oklahoma to New Mexico, Louisiana to Georgia, Indiana to Illinois, Ohio to Michigan, North Carolina to South Carolina, California to Arizona, Arizona to Colorado), the Game Room law hub to the winnings-taxes post, keno to roulette, the Vegas sign-up page to the ID-check post, and the Vegas backend page to the login page.
