@@ -91,3 +91,12 @@ Saved Google results of 23 Dec (competitor sites are not reachable from this wor
 1. Approve the noindex of /privacy/.
 2. Rule 1 and outside links: see the Crown Codex plan.
 3. Off-page (section 8): like Game Room, this site needs its first real links. [[TODO: owner input: available profiles and listings]].
+
+## Owner decisions: approved 2 January 2027
+
+The owner approved the recommendations above ("Approve recommendations").
+
+- Menu: add a "State laws" item and show the blog as the game guide hub (brief 7.4).
+- Outside links (rule 1): keep links to the official game sites and to official sources (required by 2B.1); replace news sources with official ones over time, one page at a time under the 7-day rule.
+- /privacy/: noindex,follow and removed from sitemap.xml.
+- Still open, needs owner input (not covered by the approval): founder or team name for About and Person schema; real social or directory profile URLs for Organization sameAs; off-page profiles and listings.

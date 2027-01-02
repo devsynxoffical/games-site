@@ -76,3 +76,12 @@ Saved Google results of 23 Dec (live pages of competitors are not reachable from
 
 1. "buy vegas sweeps credits": the brief names /vegas-sweeps-credits-and-points/ as the target, but the site already has /buy-vegas-sweeps-credits/ with "Buy Vegas Sweeps Credits" in its URL, title and H1 (it has no impressions and Google does not know the URL yet). Rule 7.0 wants the keyword in the URL. Recommended: target /buy-vegas-sweeps-credits/, keep /vegas-sweeps-credits-and-points/ on "vegas sweeps credits and points" (what the balance means) and link it to the buy page with the exact anchor. Or keep the brief's choice and re-target the buy page to "how to load Vegas Sweeps credits". Which one?
 2. Rule 1 and outside links: same question as on the other sites (official game links, official sources, news sources). See the Crown Codex plan.
+
+## Owner decisions: approved 2 January 2027
+
+The owner approved the recommendations above ("Approve recommendations").
+
+- "buy vegas sweeps credits" belongs to /buy-vegas-sweeps-credits/. /vegas-sweeps-credits-and-points/ keeps "vegas sweeps credits and points" and links to the buy page with the exact anchor (free from 8 Jan).
+- Outside links (rule 1): keep links to the official game sites and to official sources (required by 2B.1); replace news sources with official ones over time, one page at a time under the 7-day rule.
+- /privacy/: noindex,follow and removed from sitemap.xml.
+- Still open, needs owner input (not covered by the approval): founder or team name for About and Person schema; real social or directory profile URLs for Organization sameAs; off-page profiles and listings.

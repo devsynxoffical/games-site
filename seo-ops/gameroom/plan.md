@@ -101,3 +101,12 @@ Saved Google results of 23 Dec (competitor sites are not reachable from this wor
 2. Approve or drop the Game Room sign up page.
 3. Rule 1 and outside links: see the Crown Codex plan.
 4. Off-page (section 8): this site needs its first real links more than any content change. [[TODO: owner input: which forums, partner listings or social profiles exist for Game Room Distributors]].
+
+## Owner decisions: approved 2 January 2027
+
+The owner approved the recommendations above ("Approve recommendations").
+
+- The Game Room sign up page is approved as a topic (one new page on a day when Steps 1 to 4 are done).
+- Outside links (rule 1): keep links to the official game sites and to official sources (required by 2B.1); replace news sources with official ones over time, one page at a time under the 7-day rule.
+- /privacy/: noindex,follow and removed from sitemap.xml.
+- Still open, needs owner input (not covered by the approval): founder or team name for About and Person schema; real social or directory profile URLs for Organization sameAs; off-page profiles and listings.

@@ -84,3 +84,13 @@ Gap: the word counts, H2 topics, prices and FAQ use of those pages could not be 
 1. Does "crown codex agent" belong to /crown-codex-agent/ (recommended, the page exists) or to /crown-codex-distributor/? Home keeps "crown codex distributor" (recommended).
 2. /blog/: real intro with money links (recommended) or noindex,follow?
 3. Rule 1 says never link to or mention sites outside the 4 sites and the Gamebridge hub. The site links to the official game site (crowncodex.mobi, agent panel), to official sources (required by 2B.1), and to news sources in each law page's Sources list (sbcamericas.com, covers.com and about 40 others). Proposed: keep the official game links and official sources, and replace news sources with official ones over time. Please confirm.
+
+## Owner decisions: approved 2 January 2027
+
+The owner approved the recommendations above ("Approve recommendations").
+
+- "crown codex agent" belongs to /crown-codex-agent/; the home page keeps "crown codex distributor"; /crown-codex-distributor/ keeps "crown codex agent and distributor".
+- /blog/: stays indexable and gets a real intro with links to the money pages (free to edit from 8 Jan).
+- Outside links (rule 1): keep links to the official game sites and to official sources (required by 2B.1); replace news sources with official ones over time, one page at a time under the 7-day rule.
+- /privacy/: noindex,follow and removed from sitemap.xml.
+- Still open, needs owner input (not covered by the approval): founder or team name for About and Person schema; real social or directory profile URLs for Organization sameAs; off-page profiles and listings.
